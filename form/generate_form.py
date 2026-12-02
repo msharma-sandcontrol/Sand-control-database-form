@@ -68,7 +68,7 @@ from dictionary import (  # noqa: E402
 )
 from dictionary.conditional_fields import GAS_FVF, OIL_FVF, expand_conditional_rows  # noqa: E402
 from dictionary.masks import mask_tokens  # noqa: E402
-from dictionary.structure import LEVELS, MULTILATERAL_PARAMETER, level_limits  # noqa: E402
+from dictionary.structure import LEVELS, MULTILATERAL_PARAMETER, level_limits, level_name_fields  # noqa: E402
 from dictionary.units import BASIS_DRIVERS, basis_driver, choices_for  # noqa: E402
 from form.tabbed_layout import TABBED_CSS, TABBED_JS  # noqa: E402
 
@@ -95,6 +95,13 @@ WELL_ZONE_CLASS = {
 # whose minimum is 1 starts at 1, matching the one block every level has.
 COUNTER_ROLES = {level.counter: level.key for level in LEVELS}
 
+# A level's optional name field (Sand Body: "Sand body name"). The form shows
+# a block's name beside its number on banners, tabs, and the sections tree,
+# and suggests the names already used elsewhere in the record, so the same
+# sand body can be named the same way everywhere. Display only: files and the
+# API keep the name as an ordinary field and the number as the block position.
+NAME_ROLES = {level.name: level.key for level in LEVELS if level.name}
+
 # The masked Well-scope ID (e.g. XOM-I-00001) names exported files, so a
 # reviewer can tell records apart without opening them. Until it is complete
 # the file is named "Unnamed". Matched by exact Parameter name.
@@ -116,6 +123,7 @@ def build_model(rows: list[ParamRow]) -> dict:
 
     return {
         "limits": level_limits(rows),
+        "name_fields": level_name_fields(rows),
         "well": group_by_category_subcategory(well_rows),
         "lateral": group_by_category_subcategory(lateral_rows),
         "completion": group_by_category_subcategory(completion_rows),
@@ -216,8 +224,13 @@ def render_control(row: ParamRow, spec: FieldSpec) -> str:
             attrs += f' maxlength="{spec.max_length}"'
         if spec.pattern:
             attrs += f' pattern="{esc(spec.pattern)}"'
+        placeholder = "Enter text"
+        if row.parameter in NAME_ROLES:
+            level = NAME_ROLES[row.parameter]
+            attrs += f' data-block-name="{level}" list="block-names-{level}" autocomplete="off"'
+            placeholder = "Optional name"
         return (f'<input type="text"{attrs}{req_attr} data-param="{dp}" '
-                f'data-kind="text" placeholder="Enter text">')
+                f'data-kind="text" placeholder="{placeholder}">')
     return f'<textarea rows="2"{req_attr} data-param="{dp}" data-kind="text" placeholder="Enter text"></textarea>'
 
 
@@ -329,7 +342,7 @@ def render_sand_body_template(model: dict) -> str:
         '<div class="interval-banner">'
         '<h3 class="zone-title"><span class="lateral-prefix">LATERAL <span class="lateral-index"></span> - </span>'
         'COMPLETION INTERVAL <span class="completion-index"></span>'
-        ' - SAND BODY <span class="interval-index"></span></h3>'
+        ' - SAND BODY <span class="interval-index"></span><span class="block-name"></span></h3>'
         '</div>'
         f'{groups}'
         '</section>'
@@ -345,7 +358,7 @@ def render_completion_template(model: dict) -> str:
         '<section class="interval-instance completion-instance">'
         '<div class="interval-banner">'
         '<h2 class="zone-title"><span class="lateral-prefix">LATERAL <span class="lateral-index"></span> - </span>'
-        'COMPLETION INTERVAL <span class="interval-index"></span></h2>'
+        'COMPLETION INTERVAL <span class="interval-index"></span><span class="block-name"></span></h2>'
         '</div>'
         f'<div class="own-fields">{own_groups}</div>'
         '<div class="sand-body-nest">'
@@ -367,7 +380,7 @@ def render_lateral_template(model: dict) -> str:
         '<template id="lateral-template">'
         '<section class="interval-instance lateral-instance">'
         '<div class="interval-banner">'
-        '<h2 class="zone-title">LATERAL <span class="interval-index"></span></h2>'
+        '<h2 class="zone-title">LATERAL <span class="interval-index"></span><span class="block-name"></span></h2>'
         '</div>'
         f'<div class="own-fields">{own_groups}</div>'
         '<div class="completion-nest">'
@@ -489,6 +502,9 @@ input.mn-input { padding: .35rem .25rem; text-align: center; }
 .mask-lit { font-family: "Consolas", monospace; font-weight: bold; }
 .interval-banner { display: flex; align-items: center; justify-content: space-between; }
 .interval-banner .zone-title { flex: 1; }
+/* A named block shows its name after its number: SAND BODY 3 — M4 Sand. */
+.block-name:empty { display: none; }
+.block-name::before { content: " — "; }
 .sand-body-nest { margin: .75rem 0 0; padding: .5rem 0 .75rem 1rem; border-left: 3px solid var(--border); }
 .sand-bodies-container { display: flex; flex-direction: column; gap: .75rem; }
 .export-bar { position: sticky; z-index: 20; bottom: 0; background: #fff; border-top: 2px solid var(--header-bg); padding: .75rem 1rem; display: flex; flex-wrap: wrap; gap: .75rem; justify-content: flex-end; max-width: 1280px; margin: 0 auto; }
@@ -1015,7 +1031,55 @@ JS = r"""
     banner.querySelector('.interval-index').textContent = n;
     return banner;
   }
+  // A block's optional name (Sand Body: "Sand body name"), trimmed; '' when
+  // unnamed or the level has no name field. Only the block's own field
+  // counts, never a nested block's.
+  function nameControl(section) {
+    return Array.from(ownFields(section).querySelectorAll('[data-block-name]'))
+      .find((control) => control.closest('.interval-instance') === section) || null;
+  }
+  function blockName(section) {
+    const control = nameControl(section);
+    return control ? control.value.trim() : '';
+  }
+  // Banners show each block's name after its number. The tabbed layout reads
+  // the same field for its tabs and sections tree.
+  function refreshBlockNames() {
+    sandForm.querySelectorAll('.interval-instance').forEach((section) => {
+      const slot = section.querySelector(':scope > .interval-banner .block-name');
+      if (slot) slot.textContent = blockName(section);
+    });
+  }
+  // Typing a name suggests the names already given to other blocks of the
+  // same level, so the same sand body can be named identically everywhere.
+  sandForm.addEventListener('focusin', (event) => {
+    const input = event.target.closest('[data-block-name]');
+    if (!input) return;
+    const level = input.dataset.blockName;
+    const names = new Set();
+    sandForm.querySelectorAll(`[data-block-name="${level}"]`).forEach((other) => {
+      const name = other.value.trim();
+      if (other !== input && name) names.add(name);
+    });
+    const list = document.getElementById('block-names-' + level);
+    list.replaceChildren(...[...names].sort((a, b) => a.localeCompare(b)).map((name) => {
+      const option = document.createElement('option');
+      option.value = name;
+      return option;
+    }));
+  });
+  sandForm.addEventListener('input', (event) => {
+    if (event.target.matches('[data-block-name]')) refreshBlockNames();
+  });
+  // Stray spaces would make "M4 Sand " a different name from "M4 Sand".
+  sandForm.addEventListener('change', (event) => {
+    const input = event.target;
+    if (!input.matches('[data-block-name]') || input.value === input.value.trim()) return;
+    input.value = input.value.trim();
+    refreshBlockNames();
+  });
   function relabel() {
+    refreshBlockNames();
     lateralBlocks().forEach((lateral, i) => {
       setBlockIndex(lateral, i + 1);
       completionBlocks(lateral).forEach((completion, j) => {
@@ -1663,6 +1727,7 @@ JS = r"""
     syncBasisUnits(sandForm); // Validated above, so this only refreshes the offered units.
     refreshCounterValidity();
     syncMaskValidity();
+    refreshBlockNames();
     // A mixed imported record has no saved bulk choice. New repeaters start
     // in Field units deterministically, while existing per-field units stay put.
     lastBulkSystem = unitSystemSelect.value === 'Custom' ? 'Field' : unitSystemSelect.value;
@@ -1824,6 +1889,10 @@ def render_html(model: dict, expires_on: str = DEFAULT_EXPIRES_ON, tabbed: bool 
     presentation layer in tabbed_layout.py."""
     well_html = render_well_section(model)
     lateral_template_html = render_lateral_template(model)
+    # Suggestions for each name field, filled by the script from the names
+    # already used in the record (see NAME_ROLES).
+    name_lists = "".join(f'<datalist id="block-names-{level}"></datalist>'
+                         for level in model["name_fields"].values())
     js = (JS.replace("__SCHEMA_VERSION__", str(CURRENT_SCHEMA_VERSION))
             .replace("__LIMITS__", json.dumps(model["limits"]))
             .replace("__MULTILATERAL__", json.dumps(MULTILATERAL_PARAMETER))
@@ -1881,6 +1950,7 @@ def render_html(model: dict, expires_on: str = DEFAULT_EXPIRES_ON, tabbed: bool 
     {well_html}
     <div id="laterals-container"></div>
     {lateral_template_html}
+    {name_lists}
   </form>
 </main>
 <div class="export-bar">

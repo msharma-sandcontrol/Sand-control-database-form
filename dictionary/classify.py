@@ -78,16 +78,20 @@ def classify_field(row: ParamRow) -> FieldSpec:
         spec = parse_validation_cell(row.data_validation)
         if isinstance(spec, dict):
             length, pattern = spec.get("length"), spec.get("pattern")
+            max_length = spec.get("max_length")
             required = bool(spec.get("required"))
             if spec.get("mask"):
-                if pattern or length is not None:
+                if pattern or length is not None or max_length is not None:
                     raise ValueError(f"row {row.row_number}: a mask already fixes the format; "
-                                     "drop pattern/length")
+                                     "drop pattern/length/max_length")
                 return FieldSpec(kind="text", pattern=mask_pattern(spec["mask"]), mask=spec["mask"],
                                  same_code_as=spec.get("same_code_as"), required=required)
-            if length is not None or pattern:
+            # "max_length" caps a short one-line answer such as a name; the
+            # form draws such a field as a one-line box, not a text area.
+            if length is not None or max_length is not None or pattern:
                 return FieldSpec(
-                    kind="text", min_length=length, pattern=_resolve_pattern(pattern), required=required,
+                    kind="text", min_length=length, max_length=max_length,
+                    pattern=_resolve_pattern(pattern), required=required,
                 )
             return FieldSpec(kind="text", required=required)
         return FieldSpec(kind="text")

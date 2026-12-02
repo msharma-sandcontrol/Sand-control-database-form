@@ -20,7 +20,7 @@ architecture" below).
 ## File inventory
 
 - `MASTER.xlsx` -- **the source of truth**. Sheet `MasterView`, one row per Parameter
-  (152 currently). Shared input to both `form/generate_form.py` and `db/codegen.py` via
+  (154 currently). Shared input to both `form/generate_form.py` and `db/codegen.py` via
   the `dictionary` package -- nothing else reads it directly.
 - `dictionary/` -- the shared parser for `MASTER.xlsx`. Owns the data model (`ParamRow`,
   `FieldSpec`), the cell-DSL parsers, and `classify_field()`. Both `form/` and `db/`
@@ -102,7 +102,7 @@ Well  (rendered once per record)
            └── Sand Body {id}  (repeatable -- a completion interval has 1-10)
 ```
 
-Current row distribution: Well=56, Lateral=3, Completion Interval=62, Sand Body=31.
+Current row distribution: Well=56, Lateral=3, Completion Interval=63, Sand Body=32.
 A well that is not multilateral (`Is this a Multilateral Well?` = No) has exactly one
 lateral, its main bore; the form then hides the lateral banner and shows the
 `Lateral Details` heading as `Well Details` (`SINGLE_WELL_HEADINGS` in
@@ -146,6 +146,8 @@ plus optional modifiers (`parse_validation_cell`):
   `#` one digit, everything else fixed text. The form draws one box per letter/digit
   run with the fixed text between them (`[XOM]-I-[00001]`) and saves the joined
   string; the API checks the regex derived from the same mask (`dictionary/masks.py`).
+- Short one-line text: `{"Text": {"max_length": 60}}` -- a single-line box capped at
+  that many characters, checked by the API too (used by `Sand body name`).
   `"same_code_as": "<Parameter>"` additionally requires the leading letter code to
   equal that other field's (Field ID `XOM-F-001` must match Well ID `XOM-I-00001`).
 - Multi-number Text fields (sub-values in one cell), e.g. `Mud PSD`: one spec per
@@ -186,6 +188,14 @@ segment-recovery fallback described above. Zero cells fail outright.
   levels. Every level always has at least one block. Banners name the full path
   (`LATERAL 2 - COMPLETION INTERVAL 1 - SAND BODY 3`; the `LATERAL n` part only for a
   multilateral well), and each level numbers and colors its blocks within its parent.
+- Sand bodies can be named (optional `Sand body name`, the first field of each sand
+  body, max 60 characters). The name shows after the number wherever the number does:
+  banners (`SAND BODY 2 — M4 Sand`), tabs and tree entries (`Sand Body 2 · M4 Sand`),
+  and the missing-fields list. The box suggests names already used in the record so
+  the same sand body gets the same name everywhere, and trims stray spaces when left.
+  The number stays the block's position; the name is an ordinary stored field
+  (`sand_body.sand_body_name`). Which field names a level is set in
+  `dictionary/structure.py` (`Level.name`), matched by exact Parameter name.
 - Each level's counter field (see "Scope hierarchy") adds or removes blocks at the
   end to match it when you leave the box, press Enter, or click its arrows -- not on
   every keystroke, so typing "12" never builds 1 block first. There are no add/remove
@@ -280,10 +290,10 @@ ownership:
   `UNIQUE(well_id, ordinal)`. Named `well_lateral` because `LATERAL` is a reserved
   word in Postgres; the registry/payload key is still `lateral`.
 - `completion_interval` -- same pattern with `lateral_id` (FK to `well_lateral.id`) + the
-  ~67 Completion-Interval-scope columns (62 rows; 1 multi-number row expands into 6
+  ~68 Completion-Interval-scope columns (63 rows; 1 multi-number row expands into 6
   columns). `UNIQUE(lateral_id, ordinal)`.
-- `sand_body` -- same pattern, FK to `completion_interval.id`, + the ~36 Sand-Body-scope
-  columns (31 rows; 1 multi-number row expands into 6 columns). `UNIQUE(completion_interval_id,
+- `sand_body` -- same pattern, FK to `completion_interval.id`, + the ~37 Sand-Body-scope
+  columns (32 rows; 1 multi-number row expands into 6 columns). `UNIQUE(completion_interval_id,
   ordinal)`.
 
 Design decisions worth knowing before touching this:

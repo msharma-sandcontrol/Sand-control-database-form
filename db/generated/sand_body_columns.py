@@ -3,6 +3,7 @@
 from sqlalchemy import Column, Integer, Numeric, Text
 
 SAND_BODY_COLUMNS = [
+    Column("sand_body_name", Text, nullable=True, comment="Sand body name"),
     Column("remedial_acid_pumped_as_productivity_was_below_expectation", Text, nullable=True, comment="Remedial Acid Pumped as Productivity was Below Expectation"),
     Column("remedial_acid_helped_productivity", Text, nullable=True, comment="Remedial Acid Helped Productivity"),
     Column("remedial_acid_type", Text, nullable=True, comment="Remedial Acid Type"),

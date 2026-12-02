@@ -52,6 +52,7 @@ COMPLETION_INTERVAL_COLUMNS = [
     Column("ch_sand_control_selected_method", Text, nullable=True, comment="CH Sand Control Selected Method"),
     Column("sand_control_decision_justification", Text, nullable=True, comment="Sand Control Decision Justification"),
     Column("screen_type", Text, nullable=True, comment="Screen Type"),
+    Column("shunt_tubes_used", Boolean, nullable=True, comment="Shunt Tubes Used"),
     Column("icd_aicd", Boolean, nullable=True, comment="ICD / AICD"),
     Column("screen_gauge", Numeric, nullable=True, comment="Screen Gauge"),
     Column("screen_gauge_unit", Text, nullable=True, comment="Unit for Screen Gauge"),

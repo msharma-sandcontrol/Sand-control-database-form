@@ -150,3 +150,17 @@ def test_text_length_with_named_pattern():
     assert spec.max_length is None
     assert spec.pattern == r"^[A-Za-z0-9]+$"
     assert spec.required is True
+
+
+def test_text_max_length_makes_a_capped_one_line_field():
+    spec = classify_field(_row(input_type="Text", data_validation='{"Text": {"max_length": 60}}'))
+    assert spec.kind == "text"
+    assert spec.max_length == 60
+    assert spec.min_length is None
+    assert spec.required is False
+
+
+def test_mask_rejects_max_length():
+    import pytest
+    with pytest.raises(ValueError, match="mask already fixes"):
+        classify_field(_row(input_type="Text", data_validation='{"Text": {"mask": "AAA-#", "max_length": 5}}'))

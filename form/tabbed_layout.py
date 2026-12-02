@@ -9,7 +9,8 @@ additions:
   the Completion Intervals of the selected lateral, and the Sand Bodies of
   the selected interval each get a tab strip; only the selected block of each
   level is shown. Every tab shows how many fields are still missing in that
-  block and everything under it.
+  block and everything under it. A named sand body shows its name after its
+  number ("Sand Body 2 · M4 Sand") on its tab and in the tree.
 - A "Form sections" tree on the left that follows the scroll position and
   jumps to any section or block (switching tabs as needed).
 - Counts on section headings, tabs, and tree entries: red for required
@@ -54,7 +55,7 @@ body.tabbed { font-family: "Segoe UI", Arial, Helvetica, sans-serif; background:
 #outline-list .entry:hover { background: #f2f4f7; }
 #outline-list li.current .entry { background: #e4ecf7; border-left-color: var(--header-bg); font-weight: 600; box-shadow: 0 1px 3px #20386433; }
 #outline-list .swatch { flex: 0 0 auto; width: .7rem; height: .7rem; border-radius: 3px; border: 1px solid #0000001f; }
-#outline-list .label { flex: 1; }
+#outline-list .label { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #outline-list li.group { display: block; margin: .6rem .5rem .2rem; font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: #889; }
 #problems { margin: 0 .25rem .75rem; border: 1px solid #f1b8b2; background: #fdf3f2; border-radius: 6px; padding: .5rem .6rem; }
 #problems[hidden] { display: none; }
@@ -84,6 +85,8 @@ body.tabbed { font-family: "Segoe UI", Arial, Helvetica, sans-serif; background:
 .tablist .tablist-label { font-size: .85rem; font-weight: 700; color: #2b3a55; margin: 0 .5rem .45rem 0; white-space: nowrap; }
 .tab { display: flex; align-items: center; gap: .45rem; padding: .45rem .85rem; border: 1px solid var(--border); border-bottom: none; border-radius: 7px 7px 0 0; background: #f7f8fa; color: #445; font: inherit; font-size: .88rem; cursor: pointer; border-top: 3px solid var(--tab-color); }
 .tab:hover { background: #fff; }
+/* A long sand body name is cut short on its tab; the tooltip has it all. */
+.tab .tab-text { max-width: 18rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .tab:focus-visible { outline: 2px solid var(--header-bg); outline-offset: 1px; }
 .tab[aria-selected="true"] { background: var(--tab-color); color: var(--banner-text); font-weight: 700; padding-bottom: .55rem; }
 .tabbed #laterals-container > .lateral-instance, .tabbed .completion-instance, .tabbed .sand-body-instance { border-top-left-radius: 0; border-top-right-radius: 0; margin-top: 0; }
@@ -142,11 +145,20 @@ TABBED_JS = r"""
   function ownFields(block) { return block.classList.contains('sand-body-instance') ? block : block.querySelector(':scope > .own-fields'); }
 
   const LEVEL_NAMES = { 'lateral-instance': 'Lateral', 'completion-instance': 'Completion Interval', 'sand-body-instance': 'Sand Body' };
+  // A block's own optional name field (Sand Body: "Sand body name").
+  function blockName(el) {
+    const control = Array.from(ownFields(el).querySelectorAll('[data-block-name]'))
+      .find((c) => c.closest('.interval-instance') === el);
+    return control ? control.value.trim() : '';
+  }
+  // "Sand Body 2", or "Sand Body 2 · M4 Sand" once it is named. The number
+  // stays: it is the block's position, and names need not be unique.
   function label(el) {
     if (zoneNames.has(el)) return zoneNames.get(el);
     if (el.classList.contains('lateral-instance') && !multi()) return 'Well Details';
     const level = Object.keys(LEVEL_NAMES).find((name) => el.classList.contains(name));
-    return LEVEL_NAMES[level] + ' ' + el.dataset.intervalIndex;
+    const name = blockName(el);
+    return LEVEL_NAMES[level] + ' ' + el.dataset.intervalIndex + (name ? ' · ' + name : '');
   }
   function blockColor(el) {
     const title = zoneNames.has(el) ? el.querySelector('.zone-title') :
@@ -259,7 +271,11 @@ TABBED_JS = r"""
         if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); choose(block); }
       });
       tab.style.setProperty('--tab-color', blockColor(block));
-      tab.append(document.createTextNode(label(block)), ...countBadges(block, false, label(block)));
+      const text = document.createElement('span');
+      text.className = 'tab-text';
+      text.textContent = label(block);
+      tab.title = label(block);
+      tab.append(text, ...countBadges(block, false, label(block)));
       tab.addEventListener('click', () => choose(block));
       return tab;
     });
@@ -312,6 +328,7 @@ TABBED_JS = r"""
       const text = document.createElement('span');
       text.className = 'label';
       text.textContent = label(item.el);
+      text.title = label(item.el);
       entry.append(swatch, text);
       entry.addEventListener('click', () => goToEntry(item.el));
       // Fixed cells: required (red count or check) left, optional (yellow

@@ -23,7 +23,7 @@ Where things live:
 - Form behavior: the `JS` block in `form/generate_form.py`
 - API structure checks: `backend/app/schemas/ingest.py` (`_validate_counts`)
 - Migrations: `c8d1e2f3a4b5` (wording, start-up date), `d9e0f1a2b3c4` (laterals and the rest),
-  `e1f2a3b4c5d6` (first-indication date)
+  `e1f2a3b4c5d6` (first-indication date), `f2a3b4c5d6e7` (shunt tubes, sand body name)
 
 ---
 
@@ -180,3 +180,47 @@ old `..._preview.html` and `docs/preview.html` files are gone.
   always applies, and Enter resets the box's committed value.
 - The counter tooltips in `MASTER.xlsx` no longer say "Press Apply".
 
+## 10. 2026-12-01: sand body names and shunt tubes
+
+**Request.** Users want to name sand bodies so the same sand carries the same
+name everywhere, and to record whether shunt tubes were used.
+
+**Sand body name.** A workbook row, not a structural column: optional Text
+`Sand body name` (row 123, its own `Sand Body Details` heading at the top of
+each sand body), `{"Text": {"max_length": 60}}`. Being a dictionary row, it
+gets a DB column (`sand_body.sand_body_name`), API validation, a tooltip, and
+JSON/CSV round trips with no special code. `max_length` is a new Text
+modifier; the form and API already enforced `max_length`, only the cell
+parser lacked it. `Level.name` in `dictionary/structure.py` says which field
+names a level, matched by exact Parameter name like the counters.
+
+The form shows the name after the number on banners (`SAND BODY 2 — M4
+Sand`), tabs, tree entries, and the missing-fields list (`Sand Body 2 · M4
+Sand`), updating as the user types and after import. The box suggests names
+already used in the record (a `<datalist>`) and trims stray spaces on leaving.
+
+**Rejected:**
+- Replacing the number with the name. The number is the block's position
+  and what the counters, CSV `Sand Body` column, and API ordinals use; names
+  are optional and need not be unique.
+- Enforcing unique names within a completion interval. Nothing says two
+  entries cannot share a name, and blocking an export on it would need the
+  same rule in the API; left to the SMEs.
+- Trimming in the API. The API stores text as sent for every field; the form
+  trims the name itself.
+
+**Shunt tubes.** Optional Boolean `Shunt Tubes Used` (row 091) right after
+Screen Type under `Liners and Screens`, so it shows whenever that heading
+does. Stored as a Postgres `BOOLEAN` like the other Yes/No answers. Rows
+after each insertion were renumbered, including the references in
+`docs/unit_conversion_review.md`.
+
+**Migration.** `f2a3b4c5d6e7` adds the two nullable columns. It was written
+by hand like `e1f2a3b4c5d6`, because no Postgres was available in the
+session; run `alembic upgrade head` and `alembic check` against a real
+database before merging.
+
+**Verification.** pytest: 135 passed; the 20 database tests skipped (no
+Postgres). ruff clean; the codegen drift check is stable. No browser was
+available, so the form changes were checked by reading the generated
+markup and script, not clicked through.
