@@ -403,9 +403,15 @@ stored in `well.schema_version`:
   `Shmin gradient` instead of `Frac gradient`.
 
 The API accepts both and validates, stores, and reads back each record with its own
-version's registry. Nothing is converted between versions: the replaced questions are
-different measurements, so they have separate columns and the 1.0.0 form refuses
-version 0 files (open them in `schemas/v0/sand_control_form.html`).
+version's registry. An answer is never relabelled: the replaced questions are different
+measurements, so they have separate columns.
+
+The 1.0.0 form opens a version 0 **draft** (`upgradeV0Draft` in `form/generate_form.py`,
+JSON or CSV; a file with no status counts as a draft) and saves it as 1.0.0. Every answer
+carries over except the replaced questions (`V0_REPLACED`), which open blank with the
+chosen unit kept and the old answer and comment in the new question's comment box; the
+confirmation lists them. It refuses a completed version 0 record, which stays version 0
+(open it in `schemas/v0/sand_control_form.html`).
 
 `tests/db/test_schema_versions.py` fails if a frozen file changes or if `MASTER.xlsx`
 no longer produces the locked 1.0.0 registry (tooltips are not part of it, but row

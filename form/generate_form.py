@@ -58,6 +58,7 @@ from dictionary import (  # noqa: E402
     CURRENT_SCHEMA_VERSION,
     LATERAL_SCOPE,
     SAND_BODY_SCOPE,
+    V0_REPLACED,
     WELL_SCOPE,
     FieldSpec,
     ParamRow,
@@ -523,6 +524,9 @@ input.mn-input { padding: .35rem .25rem; text-align: center; }
 JS = r"""
 (function () {
   const SCHEMA_VERSION = __SCHEMA_VERSION__;
+  // [category, subcategory, version 0 question, its replacement here]
+  // (Sand Body questions; dictionary/schema_version.py).
+  const V0_REPLACED = __V0_REPLACED__;
   // Caps per level, read from each counter's workbook max (dictionary/structure.py).
   const LIMITS = __LIMITS__;
   const MULTILATERAL = __MULTILATERAL__;
@@ -1404,15 +1408,81 @@ JS = r"""
     return { lateral: ownFields(lateral), completion: ownFields(completion), sandBody: sandBodyBlocks(completion)[0] };
   }
 
-  // Versions are never converted: a question renamed in a new version can ask
-  // for a different measurement, so relabelling an old answer would be wrong.
   function checkSchemaVersion(version) {
     if (version === SCHEMA_VERSION) return;
-    if (version === 0) {
-      throw new Error('This file was made with the version 0 form, and this is the version ' + SCHEMA_VERSION +
-        ' form. Some questions changed meaning between them, so open it in the version 0 form.');
-    }
     throw new Error('Unsupported or missing schema version. Expected ' + SCHEMA_VERSION + '.');
+  }
+
+  function blankComments(record) {
+    const list = (value) => (Array.isArray(value) ? value : []);
+    return { well: {}, laterals: list(record.laterals).map((lateral) => ({
+      fields: {}, completion_intervals: list(lateral?.completion_intervals).map((comp) => ({
+        fields: {}, sand_bodies: list(comp?.sand_bodies).map(() => ({})) })) })) };
+  }
+  // Turns an unfinished version 0 record into one of this version, in place.
+  // A replaced question asks for a different measurement, so its old answer
+  // (and comment) becomes a comment on the new question, which is left blank;
+  // every other question is the same in both versions. Returns the old answers
+  // that moved, or null when the record is not version 0. A completed record
+  // stays version 0. The result is still checked by validateImport().
+  function upgradeV0Draft(record) {
+    if (!isObject(record) || record.schema_version !== 0) return null;
+    if (record.record_status === 'complete') {
+      throw new Error('This is a completed version 0 record, which stays version 0. Open it in the version 0 form. ' +
+        'Only version 0 drafts open in the version ' + SCHEMA_VERSION + ' form.');
+    }
+    record.comments = record.comments ?? blankComments(record);
+    const list = (value) => (Array.isArray(value) ? value : []);
+    const multilateral = list(record.laterals).length > 1;
+    const moved = [];
+    list(record.laterals).forEach((lateral, i) => {
+      list(lateral?.completion_intervals).forEach((comp, j) => {
+        list(comp?.sand_bodies).forEach((sand, k) => {
+          const notes = record.comments.laterals?.[i]?.completion_intervals?.[j]?.sand_bodies?.[k];
+          if (!isObject(notes)) return; // a malformed layout, which validateImport() reports
+          V0_REPLACED.forEach(([category, subcategory, oldName, newName]) => {
+            const answers = sand?.[category]?.[subcategory], remarks = notes[category]?.[subcategory];
+            const answer = bucketValue(sand, category, subcategory, oldName);
+            const remark = bucketValue(notes, category, subcategory, oldName);
+            if (isObject(answers)) delete answers[oldName];
+            if (isObject(remarks)) delete remarks[oldName];
+            const value = isObject(answer) ? answer.value : answer;
+            const unit = isObject(answer) ? answer.unit : null;
+            const hasValue = value !== null && value !== undefined && value !== '';
+            if (hasValue && typeof value !== 'string' && typeof value !== 'number') {
+              throw new Error('Invalid field value: ' + oldName);
+            }
+            // Keep the chosen unit for the new, blank question.
+            if (unit && bucketValue(sand, category, subcategory, newName) === null) {
+              putBucketValue(sand, category, subcategory, newName, { value: null, unit });
+            }
+            const label = 'Version 0 ' + oldName;
+            const text = [
+              hasValue ? label + ': ' + value + (unit ? ' ' + unit : '') : '',
+              remark ? (hasValue ? 'Comment: ' : label + ' comment: ') + remark : '',
+              bucketValue(notes, category, subcategory, newName) ?? '',
+            ].filter(Boolean).join('. ');
+            if (text) putBucketValue(notes, category, subcategory, newName, text);
+            if (hasValue) {
+              moved.push((multilateral ? 'Lateral ' + (i + 1) + ', ' : '') + 'Completion Interval ' + (j + 1) +
+                ', Sand Body ' + (k + 1) + ': ' + oldName + ' ' + value + (unit ? ' ' + unit : ''));
+            }
+          });
+        });
+      });
+    });
+    record.schema_version = SCHEMA_VERSION;
+    return moved;
+  }
+  function v0DraftNotice(moved) {
+    const shown = moved.slice(0, 10);
+    const rest = moved.length - shown.length;
+    return 'This is a version 0 draft. It will open as a version ' + SCHEMA_VERSION + ' draft, and saving it will make a ' +
+      'version ' + SCHEMA_VERSION + ' file. The version 0 file itself is not changed.\n\n' +
+      (moved.length ? 'Some questions now ask for a different measurement (' +
+        V0_REPLACED.map(([, , oldName, newName]) => oldName + ' is now ' + newName).join('; ') +
+        '). They are left blank, and these old answers are kept in their comment boxes:\n' +
+        shown.map((line) => '- ' + line).join('\n') + (rest ? '\n- and ' + rest + ' more' : '') + '\n\n' : '');
   }
 
   function csvToData(text) {
@@ -1464,9 +1534,9 @@ JS = r"""
       if (type === 'metadata') {
         if (parameter === 'schema_version') {
           record.schema_version = value === '0' ? 0 : value; // JSON files write version 0 as a number
-          // Checked before any field row, so an older file is named as such
-          // instead of failing on the first question this version renamed.
-          checkSchemaVersion(record.schema_version);
+          // Checked before any field row, so an unknown version is named as
+          // such instead of failing on the first unfamiliar question.
+          if (record.schema_version !== 0) checkSchemaVersion(record.schema_version);
         }
         else if (parameter === 'generated_at') record.generated_at = value;
         else if (parameter === 'record_status') record.record_status = value;
@@ -1491,7 +1561,11 @@ JS = r"""
         const [lateral, notes] = lateralAt(lRaw);
         values = lateral.fields; comments = notes.fields; root = roots.lateral;
       }
-      const fieldRow = findFieldRow(root, category, subcategory, parameter);
+      // A replaced version 0 question keeps its old name in the record until
+      // upgradeV0Draft() handles it; its replacement says what it looks like.
+      const replaced = record.schema_version === 0 && sRaw !== '' && V0_REPLACED.find(([cat, sub, oldName]) =>
+        cat === category && sub === subcategory && oldName === parameter);
+      const fieldRow = findFieldRow(root, category, subcategory, replaced ? replaced[3] : parameter);
       if (!fieldRow) throw new Error('Unknown CSV field: ' + parameter);
       const unitElement = fieldRow.querySelector('.field-unit');
       const choices = unitElement.tagName === 'SELECT' ? unitChoices(unitElement).map((choice) => choice.unit) :
@@ -1631,9 +1705,7 @@ JS = r"""
     const roots = templateRoots();
     const wellType = findBucketParamValue(record.well, 'Well type');
     validateBucket(record.well, wellSection, false, wellType);
-    const comments = record.comments ?? { well: {}, laterals: record.laterals.map((lateral) => ({
-      fields: {}, completion_intervals: (lateral?.completion_intervals || []).map((comp) => ({
-        fields: {}, sand_bodies: (comp?.sand_bodies || []).map(() => ({})) })) })) };
+    const comments = record.comments ?? blankComments(record);
     if (!isObject(comments)) throw new Error('Comments are not an object.');
     validateBucket(comments.well, wellSection, true);
     checkSameLength(comments.laterals, record.laterals, 'lateral');
@@ -1817,11 +1889,15 @@ JS = r"""
     try {
       const content = await file.text();
       const record = file.name.toLowerCase().endsWith('.csv') ? csvToData(content) : JSON.parse(content);
+      const moved = upgradeV0Draft(record); // null unless this is a version 0 draft
       validateImport(record);
-      if (!window.confirm('Importing will replace the current form entries. Continue?')) return;
+      if (!window.confirm((moved ? v0DraftNotice(moved) : '') +
+          'Importing will replace the current form entries. Continue?')) return;
       restoreData(record);
       importStatus.textContent = 'Loaded ' + file.name +
-        (record.record_status ? ' (' + record.record_status + ')' : '') + '.';
+        (record.record_status ? ' (' + record.record_status + ')' : '') + '.' +
+        (moved ? ' Opened as version ' + SCHEMA_VERSION + ' (was version 0).' : '') +
+        (moved?.length ? ' ' + moved.length + ' old answer(s) kept in comment boxes.' : '');
     } catch (error) {
       importStatus.textContent = 'Could not load ' + file.name + ': ' + error.message;
       window.alert(importStatus.textContent);
@@ -1906,6 +1982,7 @@ def render_html(model: dict, expires_on: str = DEFAULT_EXPIRES_ON, tabbed: bool 
     name_lists = "".join(f'<datalist id="block-names-{level}"></datalist>'
                          for level in model["name_fields"].values())
     js = (JS.replace("__SCHEMA_VERSION__", json.dumps(CURRENT_SCHEMA_VERSION))
+            .replace("__V0_REPLACED__", json.dumps(V0_REPLACED))
             .replace("__LIMITS__", json.dumps(model["limits"]))
             .replace("__MULTILATERAL__", json.dumps(MULTILATERAL_PARAMETER))
             .replace("__EXPIRES_ON__", json.dumps(expires_on) if expires_on else "null")

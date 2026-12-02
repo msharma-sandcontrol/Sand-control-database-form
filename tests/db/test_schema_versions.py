@@ -12,7 +12,7 @@ from backend.app.schemas.ingest import RecordIngest
 from db.base import Base
 from db.mapping import REGISTRIES, build_record_out, flatten_bucket
 from db.models import SandBody  # noqa: F401  (registers the tables)
-from dictionary import CURRENT_SCHEMA_VERSION
+from dictionary import CURRENT_SCHEMA_VERSION, V0_REPLACED
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 SCHEMAS = REPO_ROOT / "schemas"
@@ -69,6 +69,21 @@ def test_every_version_has_its_columns(version):
             assert type(columns[name].type).__name__ == entry["db_type"]
         if entry["unit_column"]:
             assert entry["unit_column"] in columns
+
+
+def test_draft_upgrade_list_covers_every_removed_question():
+    # The form moves exactly these answers when it opens a version 0 draft; any
+    # other version 0 question must load unchanged.
+    old, new = REGISTRIES[0], REGISTRIES["1.0.0"]
+    assert {f"sand_body::{cat}::{sub}::{name}" for cat, sub, name, _ in V0_REPLACED} == set(old) - set(new)
+    for cat, sub, old_name, new_name in V0_REPLACED:
+        # Same unit choices, so a draft's unit selection carries over.
+        assert (new[f"sand_body::{cat}::{sub}::{new_name}"]["unit_choices"]
+                == old[f"sand_body::{cat}::{sub}::{old_name}"]["unit_choices"])
+    for key in set(old) & set(new):
+        ignored = {"row_number"}
+        assert ({k: v for k, v in old[key].items() if k not in ignored}
+                == {k: v for k, v in new[key].items() if k not in ignored})
 
 
 def _with_sand_answer(payload: dict, parameter: str) -> dict:

@@ -24,9 +24,13 @@ API rejects files explicitly marked as drafts. Both file formats carry
 `schema_version`, currently `"1.0.0"`, which is locked: any change to the
 questions needs a new version. Version 0, used for the first submissions, is
 frozen in `schemas/v0/` with its own form. The API accepts both, checks each
-record with its own version's rules, and stores the version with it. Answers are
-never converted between versions, so the 1.0.0 form does not open version 0
-files; open those in `schemas/v0/sand_control_form.html`.
+record with its own version's rules, and stores the version with it.
+
+The 1.0.0 form opens version 0 **drafts** (JSON or CSV) and saves them as 1.0.0.
+Two questions now ask for a different measurement (Core Derived P10 Rock UCS,
+Shmin gradient); they open blank, with the old answer in the comment box. A
+completed version 0 record stays version 0: open it in
+`schemas/v0/sand_control_form.html`.
 
 This repository is the durable source of truth for the whole system --
 schema, migrations, backend, form, tests, and configuration. It does **not**

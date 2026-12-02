@@ -29,6 +29,7 @@ from dictionary.parsing import (
 from dictionary.schema_version import (
     CURRENT_SCHEMA_VERSION,
     SUPPORTED_SCHEMA_VERSIONS,
+    V0_REPLACED,
     is_supported_schema_version,
     parse_stored_schema_version,
 )
@@ -39,6 +40,7 @@ __all__ = [
     "LATERAL_SCOPE",
     "CURRENT_SCHEMA_VERSION",
     "SUPPORTED_SCHEMA_VERSIONS",
+    "V0_REPLACED",
     "is_supported_schema_version",
     "parse_stored_schema_version",
     "MULTI_LABEL_SUFFIX_RE",

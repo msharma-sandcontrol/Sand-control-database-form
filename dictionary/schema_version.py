@@ -8,15 +8,25 @@
   rules needs a new version here and a new schemas/ folder. Tooltips are not
   part of the contract.
 
-A record is always checked and read back with the rules of its own version.
-Nothing is converted between versions: 1.0.0 asks for different measurements
-in places (Core Derived P10 Rock UCS is not version 0's Core Derived Min Rock
-UCS; Shmin gradient is not its Frac gradient).
+A submitted record is always checked and read back with the rules of its own
+version, and an answer is never relabelled: 1.0.0 asks for different
+measurements in places (see V0_REPLACED). The form opens an unfinished version
+0 draft as a 1.0.0 draft, leaving the replaced questions blank and keeping
+their old answers as comments.
 """
 CURRENT_SCHEMA_VERSION = "1.0.0"
 
 # Every version the API accepts, as it is written in a JSON file.
 SUPPORTED_SCHEMA_VERSIONS = (0, CURRENT_SCHEMA_VERSION)
+
+# Sand Body questions of version 0 that 1.0.0 replaced with a different
+# measurement: (category, subcategory, version 0 question, 1.0.0 question).
+V0_REPLACED = (
+    ("Reservoir Characterization", "Reservoir Rock and Fluid Properties",
+     "Core Derived Min Rock UCS", "Core Derived P10 Rock UCS"),
+    ("Reservoir Characterization", "Reservoir Rock and Fluid Properties",
+     "Frac gradient", "Shmin gradient"),
+)
 
 
 def is_supported_schema_version(value: object) -> bool:

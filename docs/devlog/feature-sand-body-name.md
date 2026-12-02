@@ -247,8 +247,8 @@ integer 0 or the string `"1.0.0"` in files, text in `well.schema_version`.
   a P10 and a frac gradient is not Shmin, so old answers would be relabelled as
   measurements nobody made. The old columns stay (`V0_ONLY_COLUMNS` in
   `db/models/sand_body.py`) beside the new ones.
-- Importing version 0 files in the 1.0.0 form, for the same reason. It names the
-  file's version and points to the version 0 form.
+- Importing completed version 0 files in the 1.0.0 form: a submission stays what it
+  was. (Drafts were refused too at first; section 12 opens them.)
 
 **Known gap.** Version 0 was mutable, so files labelled 0 from builds older than
 `829b7f2`, or from the section 10 build (2026-12-01, still labelled 0), can
@@ -257,3 +257,26 @@ differ from the frozen shape; where they do, the API rejects them.
 **Verification.** Tests without a database pass; the database tests were skipped
 (no Postgres) and the migration was only rendered as SQL, not run. No browser was
 available to click through the form.
+
+## 12. 2026-12-02: version 0 drafts open in the 1.0.0 form
+
+**Request.** People with unfinished version 0 drafts should be able to finish them in
+the new form, with as much carried over as possible.
+
+`upgradeV0Draft` turns the parsed JSON or CSV into a 1.0.0 record before the usual import
+checks. All questions are identical in both versions except `V0_REPLACED`
+(`dictionary/schema_version.py`, checked against the frozen registries by a test). Those
+open blank; the old answer, unit, and comment become the new question's comment (`Version
+0 Frac gradient: 15.25 ppg. Comment: ...`), so nothing is lost and nothing is relabelled.
+The confirmation lists the moved answers; saving writes `"1.0.0"`; the old file is
+untouched. Drafts from the section 10 build (labelled 0, with the two new fields) also
+open with those answers.
+
+**Rejected:** copying the old value into the new question (a minimum is not a P10), and
+opening completed version 0 records (a submission would silently become another version).
+
+**Verification.** Headless Chrome, both layouts: drafts made in the frozen version 0
+form, opened from JSON and CSV (identical results), re-saved, and reopened; completed
+files, an unknown version, a malformed layout, and an empty file refused with the form
+untouched; a full draft exported as a completed record accepted by `RecordIngest` as
+1.0.0. The same run showed section 10's names on banners, tabs, and tree.
