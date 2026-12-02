@@ -23,7 +23,8 @@ Where things live:
 - Form behavior: the `JS` block in `form/generate_form.py`
 - API structure checks: `backend/app/schemas/ingest.py` (`_validate_counts`)
 - Migrations: `c8d1e2f3a4b5` (wording, start-up date), `d9e0f1a2b3c4` (laterals and the rest),
-  `e1f2a3b4c5d6` (first-indication date), `f2a3b4c5d6e7` (shunt tubes, sand body name)
+  `e1f2a3b4c5d6` (first-indication date), `f2a3b4c5d6e7` (shunt tubes, sand body name),
+  `a3b4c5d6e7f8` (schema 1.0.0)
 
 ---
 
@@ -133,7 +134,7 @@ Unicode mode).
   effectively optional already, and a failed well may never have been shut in.
 - Fluid Type: Condensate shows Dew Point Pressure (Pd) and CGR and hides Bo,
   Bubble Point, and Rs; Wet Gas and Dry Gas hide the oil properties too.
-- SI pressure is bar (PI per bar, frac gradient bar/m, compressibility
+- SI pressure is bar (PI per bar, Shmin gradient bar/m (then Frac gradient), compressibility
   10⁻⁶/bar). Units are stored as text beside values, so no schema change.
 - Drill Bit Size has a fixed `in` unit; OHFP was added as an open-hole method
   but reveals no extra fields yet (open question for the SMEs).
@@ -153,8 +154,7 @@ Unicode mode).
 - Which fields should OHFP reveal?
 - Should the failure dates be checked for order (first choke back <= shut-in
   <= complete failure)?
-- Schema version 0 is still mutable. When it is frozen as version 1, add a test
-  that fails if the registry changes without a version bump.
+- ~~Schema version 0 is still mutable.~~ Closed by section 11.
 
 ## 9. 2026-11-04: tabbed layout made official, Apply removed
 
@@ -224,3 +224,36 @@ database before merging.
 Postgres). ruff clean; the codegen drift check is stable. No browser was
 available, so the form changes were checked by reading the generated
 markup and script, not clicked through.
+
+## 11. 2026-12-02: version 0 frozen, schema 1.0.0 locked
+
+**Request.** A few submissions were made with version 0, so version 0 stays as
+it was before section 10 (commit `829b7f2`). Section 10 plus two renames become
+1.0.0: row 132 `Core Derived Min Rock UCS` -> `Core Derived P10 Rock UCS`, and
+row 154 `Frac gradient` -> `Shmin gradient` (tooltips reworded to match).
+
+**Frozen copies.** `schemas/v0/` holds the workbook, form, logic tree, and field
+registry from `829b7f2`, byte for byte. `schemas/v1.0.0/field_registry.json` is
+the locked 1.0.0 contract. `tests/db/test_schema_versions.py` pins their hashes
+and fails if `MASTER.xlsx` no longer produces the locked registry.
+
+**The API accepts both** and applies each record's own version throughout
+(`db/mapping.py` takes a `version`). Lateral and interval fields are now validated
+in `RecordIngest`, the only level that knows the version. `schema_version` is the
+integer 0 or the string `"1.0.0"` in files, text in `well.schema_version`.
+
+**Rejected:**
+- Renaming the columns, or converting version 0 records to 1.0.0. A minimum is not
+  a P10 and a frac gradient is not Shmin, so old answers would be relabelled as
+  measurements nobody made. The old columns stay (`V0_ONLY_COLUMNS` in
+  `db/models/sand_body.py`) beside the new ones.
+- Importing version 0 files in the 1.0.0 form, for the same reason. It names the
+  file's version and points to the version 0 form.
+
+**Known gap.** Version 0 was mutable, so files labelled 0 from builds older than
+`829b7f2`, or from the section 10 build (2026-12-01, still labelled 0), can
+differ from the frozen shape; where they do, the API rejects them.
+
+**Verification.** Tests without a database pass; the database tests were skipped
+(no Postgres) and the migration was only rendered as SQL, not run. No browser was
+available to click through the form.

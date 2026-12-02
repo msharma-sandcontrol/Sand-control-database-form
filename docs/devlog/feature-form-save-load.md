@@ -148,7 +148,7 @@ the review doc:
 
 - **Screen gauge**: 0.001 in of slot opening, so ×25.4 to microns.
 - **ppa**: pounds of proppant added per US gallon of clean fluid.
-- **Frac gradient in ppg**: equivalent mud weight, converted to kPa/m with
+- **Shmin gradient in ppg** (named Frac gradient before schema 1.0.0): equivalent mud weight, converted to kPa/m with
   standard gravity.
 
 Javid's branch pairs these labels with the same target units but defines no

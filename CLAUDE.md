@@ -63,6 +63,9 @@ architecture" below).
 - `docs/devlog/` -- per-branch development logs explaining what changed, why, and
   which alternatives were rejected. Read the relevant one before changing units,
   visibility parity, or form save/load behavior.
+- `schemas/` -- frozen schema versions, never edited. `v0/` is the workbook, form,
+  logic tree, and registry behind the first submissions (commit `829b7f2`);
+  `v1.0.0/field_registry.json` is the locked current contract. See "Schema versions".
 - `db/` -- SQLAlchemy schema, the dictionary-driven codegen pipeline, and Alembic
   migrations. See "Database & API architecture" below.
 - `backend/` -- the FastAPI app: org-token auth, submit/fetch endpoints.
@@ -146,10 +149,10 @@ plus optional modifiers (`parse_validation_cell`):
   `#` one digit, everything else fixed text. The form draws one box per letter/digit
   run with the fixed text between them (`[XOM]-I-[00001]`) and saves the joined
   string; the API checks the regex derived from the same mask (`dictionary/masks.py`).
-- Short one-line text: `{"Text": {"max_length": 60}}` -- a single-line box capped at
-  that many characters, checked by the API too (used by `Sand body name`).
   `"same_code_as": "<Parameter>"` additionally requires the leading letter code to
   equal that other field's (Field ID `XOM-F-001` must match Well ID `XOM-I-00001`).
+- Short one-line text: `{"Text": {"max_length": 60}}` -- a single-line box capped at
+  that many characters, checked by the API too (used by `Sand body name`).
 - Multi-number Text fields (sub-values in one cell), e.g. `Mud PSD`: one spec per
   sub-value, each shaped like a normal Data Validation cell -- so sub-values can carry
   independent types/constraints. The two multi-number cells on the current sheet write
@@ -283,7 +286,7 @@ ownership:
   only credential stored; the plaintext token is shown once, at creation time.
 - `well` -- structural/audit columns (`id`, `organization_id`, `created_at`,
   `updated_at`, `submitted_at`, `raw_payload` JSONB) + one column per Well-scope
-  Parameter (56 currently), plus `schema_version` (currently 0).
+  Parameter (56 currently), plus `schema_version` (text: `0` or `1.0.0`).
 - `well_lateral` -- `id`, `well_id` (FK, `ON DELETE CASCADE`), `ordinal` (1-based
   submission order, **not** used for referential integrity; Lateral 1 is the main
   bore), timestamps + the Lateral-scope columns (TD MD/TVD and the interval counter).
@@ -294,7 +297,7 @@ ownership:
   columns). `UNIQUE(lateral_id, ordinal)`.
 - `sand_body` -- same pattern, FK to `completion_interval.id`, + the ~37 Sand-Body-scope
   columns (32 rows; 1 multi-number row expands into 6 columns). `UNIQUE(completion_interval_id,
-  ordinal)`.
+  ordinal)`. Also keeps the columns only version 0 records use (`V0_ONLY_COLUMNS`).
 
 Design decisions worth knowing before touching this:
 
@@ -386,11 +389,30 @@ the well is multilateral, and every counter equal to its number of blocks. The
 ingest payload's shape is the same nested `Category -> Subcategory -> Parameter ->
 value` structure the form's own JSON export produces, modeled as generic nested dicts
 in `backend/app/schemas/ingest.py` rather than ~150 named fields, validated by
-`db/mapping.py`. JSON and CSV exports both include an explicit schema version.
-The API requires version 0 and persists it in `well.schema_version`; the current
-development schema may change without bumping version 0 until company data is
-received. At that point, freeze a stable version and add explicit compatibility
-paths for later schemas. There are no company records or legacy parsers yet.
+`db/mapping.py`.
+
+### Schema versions
+
+JSON and CSV exports carry an explicit schema version (`dictionary/schema_version.py`),
+stored in `well.schema_version`:
+
+- **0** (the JSON integer) -- the shape behind the first submissions, frozen in
+  `schemas/v0/` as of commit `829b7f2`.
+- **"1.0.0"** -- current and **locked**. Adds `Sand body name` and `Shunt Tubes Used`;
+  asks `Core Derived P10 Rock UCS` instead of `Core Derived Min Rock UCS` and
+  `Shmin gradient` instead of `Frac gradient`.
+
+The API accepts both and validates, stores, and reads back each record with its own
+version's registry. Nothing is converted between versions: the replaced questions are
+different measurements, so they have separate columns and the 1.0.0 form refuses
+version 0 files (open them in `schemas/v0/sand_control_form.html`).
+
+`tests/db/test_schema_versions.py` fails if a frozen file changes or if `MASTER.xlsx`
+no longer produces the locked 1.0.0 registry (tooltips are not part of it, but row
+numbers are). To change the questions: bump `CURRENT_SCHEMA_VERSION`, add its
+`schemas/v<version>/field_registry.json`, add the replaced version to
+`SUPPORTED_SCHEMA_VERSIONS` and `REGISTRY_PATHS` (`db/mapping.py`) from its frozen
+copy, and keep the columns it alone uses.
 
 ### Local reproducibility
 

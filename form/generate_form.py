@@ -1404,6 +1404,17 @@ JS = r"""
     return { lateral: ownFields(lateral), completion: ownFields(completion), sandBody: sandBodyBlocks(completion)[0] };
   }
 
+  // Versions are never converted: a question renamed in a new version can ask
+  // for a different measurement, so relabelling an old answer would be wrong.
+  function checkSchemaVersion(version) {
+    if (version === SCHEMA_VERSION) return;
+    if (version === 0) {
+      throw new Error('This file was made with the version 0 form, and this is the version ' + SCHEMA_VERSION +
+        ' form. Some questions changed meaning between them, so open it in the version 0 form.');
+    }
+    throw new Error('Unsupported or missing schema version. Expected ' + SCHEMA_VERSION + '.');
+  }
+
   function csvToData(text) {
     const rows = parseCsv(text);
     if (!rows.length || rows[0].join('\0') !== CSV_HEADER.join('\0')) {
@@ -1452,8 +1463,10 @@ JS = r"""
       const [category, subcategory, parameter, lRaw, cRaw, sRaw, value, unit, comment, type] = row;
       if (type === 'metadata') {
         if (parameter === 'schema_version') {
-          if (!/^(0|[1-9]\d*)$/.test(value)) throw new Error('Invalid schema version in CSV.');
-          record.schema_version = Number(value);
+          record.schema_version = value === '0' ? 0 : value; // JSON files write version 0 as a number
+          // Checked before any field row, so an older file is named as such
+          // instead of failing on the first question this version renamed.
+          checkSchemaVersion(record.schema_version);
         }
         else if (parameter === 'generated_at') record.generated_at = value;
         else if (parameter === 'record_status') record.record_status = value;
@@ -1605,9 +1618,8 @@ JS = r"""
   }
 
   function validateImport(record) {
-    if (!isObject(record) || record.schema_version !== SCHEMA_VERSION) {
-      throw new Error('Unsupported or missing schema version. Expected ' + SCHEMA_VERSION + '.');
-    }
+    if (!isObject(record)) throw new Error('The file does not hold a record.');
+    checkSchemaVersion(record.schema_version);
     if (record.record_status != null &&
         record.record_status !== 'draft' && record.record_status !== 'complete') {
       throw new Error('Unknown file status.');
@@ -1893,7 +1905,7 @@ def render_html(model: dict, expires_on: str = DEFAULT_EXPIRES_ON, tabbed: bool 
     # already used in the record (see NAME_ROLES).
     name_lists = "".join(f'<datalist id="block-names-{level}"></datalist>'
                          for level in model["name_fields"].values())
-    js = (JS.replace("__SCHEMA_VERSION__", str(CURRENT_SCHEMA_VERSION))
+    js = (JS.replace("__SCHEMA_VERSION__", json.dumps(CURRENT_SCHEMA_VERSION))
             .replace("__LIMITS__", json.dumps(model["limits"]))
             .replace("__MULTILATERAL__", json.dumps(MULTILATERAL_PARAMETER))
             .replace("__EXPIRES_ON__", json.dumps(expires_on) if expires_on else "null")

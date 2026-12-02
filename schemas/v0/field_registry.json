@@ -1,0 +1,6952 @@
+{
+  "completion_interval::Completion::Cased Hole Details::Casing Size": {
+    "category": "Completion",
+    "db_columns": [
+      "casing_size"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Casing Size",
+    "pattern": null,
+    "required": false,
+    "row_number": 78,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Cased Hole Details",
+    "table": "completion_interval",
+    "unit": "inch",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 2.54,
+        "system": "Field",
+        "unit": "inch"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "cm"
+      }
+    ],
+    "unit_column": "casing_size_unit",
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Cased Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::Cased Hole Details::Charge Type": {
+    "category": "Completion",
+    "db_columns": [
+      "charge_type"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "BH",
+      "DP"
+    ],
+    "parameter": "Charge Type",
+    "pattern": null,
+    "required": false,
+    "row_number": 84,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Cased Hole Details",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Cased Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::Cased Hole Details::Gross Perf Length": {
+    "category": "Completion",
+    "db_columns": [
+      "gross_perf_length"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Gross Perf Length",
+    "pattern": null,
+    "required": false,
+    "row_number": 79,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Cased Hole Details",
+    "table": "completion_interval",
+    "unit": "ft",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.3048,
+        "system": "Field",
+        "unit": "ft"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "m"
+      }
+    ],
+    "unit_column": "gross_perf_length_unit",
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Cased Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::Cased Hole Details::Net Perf Length": {
+    "category": "Completion",
+    "db_columns": [
+      "net_perf_length"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Net Perf Length",
+    "pattern": null,
+    "required": false,
+    "row_number": 80,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Cased Hole Details",
+    "table": "completion_interval",
+    "unit": "ft",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.3048,
+        "system": "Field",
+        "unit": "ft"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "m"
+      }
+    ],
+    "unit_column": "net_perf_length_unit",
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Cased Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::Cased Hole Details::OB / OB Magnitude": {
+    "category": "Completion",
+    "db_columns": [
+      "ob_ob_magnitude"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "OB / OB Magnitude",
+    "pattern": null,
+    "required": false,
+    "row_number": 86,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Cased Hole Details",
+    "table": "completion_interval",
+    "unit": "psi",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.0689475729316836,
+        "system": "Field",
+        "unit": "psi"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "bar"
+      }
+    ],
+    "unit_column": "ob_ob_magnitude_unit",
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Cased Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::Cased Hole Details::Perforation Charge Casing Material": {
+    "category": "Completion",
+    "db_columns": [
+      "perforation_charge_casing_material"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Steel",
+      "Low Debris Steel",
+      "Zinc"
+    ],
+    "parameter": "Perforation Charge Casing Material",
+    "pattern": null,
+    "required": false,
+    "row_number": 83,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Cased Hole Details",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Cased Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::Cased Hole Details::Perforation Gun Size": {
+    "category": "Completion",
+    "db_columns": [
+      "perforation_gun_size"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Perforation Gun Size",
+    "pattern": null,
+    "required": false,
+    "row_number": 81,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Cased Hole Details",
+    "table": "completion_interval",
+    "unit": "inch",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 2.54,
+        "system": "Field",
+        "unit": "inch"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "cm"
+      }
+    ],
+    "unit_column": "perforation_gun_size_unit",
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Cased Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::Cased Hole Details::Perforation SPF": {
+    "category": "Completion",
+    "db_columns": [
+      "perforation_spf"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Perforation SPF",
+    "pattern": null,
+    "required": false,
+    "row_number": 82,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Cased Hole Details",
+    "table": "completion_interval",
+    "unit": "shots/ft",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 3.280839895013123,
+        "system": "Field",
+        "unit": "shots/ft"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "shots/m"
+      }
+    ],
+    "unit_column": "perforation_spf_unit",
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Cased Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::Cased Hole Details::Perforation Strategy": {
+    "category": "Completion",
+    "db_columns": [
+      "perforation_strategy"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "OB",
+      "UB",
+      "OB & Surge",
+      "UB & Surge"
+    ],
+    "parameter": "Perforation Strategy",
+    "pattern": null,
+    "required": false,
+    "row_number": 85,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Cased Hole Details",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Cased Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::Completion Details::Completion Type": {
+    "category": "Completion",
+    "db_columns": [
+      "completion_type"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Open Hole",
+      "Cased Hole"
+    ],
+    "parameter": "Completion Type",
+    "pattern": null,
+    "required": false,
+    "row_number": 61,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Completion Details",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "completion_interval::Completion::Completion Details::Sandface Completion Date": {
+    "category": "Completion",
+    "db_columns": [
+      "sandface_completion_date"
+    ],
+    "db_type": "Date",
+    "kind": "date",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Sandface Completion Date",
+    "pattern": null,
+    "required": false,
+    "row_number": 62,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Completion Details",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "completion_interval::Completion::Gravel Packing::% Pack through Shunts": {
+    "category": "Completion",
+    "db_columns": [
+      "pack_through_shunts"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "% Pack through Shunts",
+    "pattern": null,
+    "required": false,
+    "row_number": 103,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Gravel Packing",
+    "table": "completion_interval",
+    "unit": "%",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "both",
+        "unit": "%"
+      }
+    ],
+    "unit_column": null,
+    "visibility": {
+      "hide": [
+        {
+          "parameter": "Placement Method",
+          "value": "Circ Pack"
+        }
+      ],
+      "show": [
+        {
+          "parameter": "Placement Method",
+          "value": "Shunt"
+        }
+      ],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Gravel Packing::Carrier Fluid Density": {
+    "category": "Completion",
+    "db_columns": [
+      "carrier_fluid_density"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Carrier Fluid Density",
+    "pattern": null,
+    "required": false,
+    "row_number": 111,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Gravel Packing",
+    "table": "completion_interval",
+    "unit": "ppg",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.11982642731689663,
+        "system": "Field",
+        "unit": "ppg"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "g/cm\u00b3"
+      }
+    ],
+    "unit_column": "carrier_fluid_density_unit",
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Gravel Packing::Carrier Fluid Type - CHFP": {
+    "category": "Completion",
+    "db_columns": [
+      "carrier_fluid_type_chfp"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Xlink Gel",
+      "VES",
+      "HEC"
+    ],
+    "parameter": "Carrier Fluid Type - CHFP",
+    "pattern": null,
+    "required": false,
+    "row_number": 109,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Gravel Packing",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "CHFP"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "CHFP"
+        }
+      ],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Gravel Packing::Carrier Fluid Type - CHGP": {
+    "category": "Completion",
+    "db_columns": [
+      "carrier_fluid_type_chgp"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Brine",
+      "Linear Gel",
+      "HEC",
+      "Xlinked Gel",
+      "VES",
+      "Xanthan"
+    ],
+    "parameter": "Carrier Fluid Type - CHGP",
+    "pattern": null,
+    "required": false,
+    "row_number": 110,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Gravel Packing",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "CHGP"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "CHGP"
+        }
+      ],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Gravel Packing::Carrier Fluid Type - OHGP": {
+    "category": "Completion",
+    "db_columns": [
+      "carrier_fluid_type_ohgp"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Brine",
+      "Xanthan",
+      "VES",
+      "HEC",
+      "Oil Based"
+    ],
+    "parameter": "Carrier Fluid Type - OHGP",
+    "pattern": null,
+    "required": false,
+    "row_number": 108,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Gravel Packing",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "OHGP"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "OHGP"
+        }
+      ],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Gravel Packing::Full Pack from Log": {
+    "category": "Completion",
+    "db_columns": [
+      "full_pack_from_log"
+    ],
+    "db_type": "Boolean",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "parameter": "Full Pack from Log",
+    "pattern": null,
+    "required": false,
+    "row_number": 117,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Gravel Packing",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "CHFP"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "CHFP"
+        }
+      ],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Gravel Packing::Max Proppant Concentration": {
+    "category": "Completion",
+    "db_columns": [
+      "max_proppant_concentration"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Max Proppant Concentration",
+    "pattern": null,
+    "required": false,
+    "row_number": 113,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Gravel Packing",
+    "table": "completion_interval",
+    "unit": "ppa",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 119.82642731689663,
+        "system": "Field",
+        "unit": "ppa"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "kg/m\u00b3 clean fluid"
+      }
+    ],
+    "unit_column": "max_proppant_concentration_unit",
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Gravel Packing::Max Pump Rate": {
+    "category": "Completion",
+    "db_columns": [
+      "max_pump_rate"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Max Pump Rate",
+    "pattern": null,
+    "required": false,
+    "row_number": 114,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Gravel Packing",
+    "table": "completion_interval",
+    "unit": "bpm",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 2.6497882488,
+        "system": "Field",
+        "unit": "bpm"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "L/s"
+      }
+    ],
+    "unit_column": "max_pump_rate_unit",
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Gravel Packing::Net Pressure Gain": {
+    "category": "Completion",
+    "db_columns": [
+      "net_pressure_gain"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Net Pressure Gain",
+    "pattern": null,
+    "required": false,
+    "row_number": 115,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Gravel Packing",
+    "table": "completion_interval",
+    "unit": "psi",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.0689475729316836,
+        "system": "Field",
+        "unit": "psi"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "bar"
+      }
+    ],
+    "unit_column": "net_pressure_gain_unit",
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Cased Hole"
+        }
+      ],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Gravel Packing::Pack Efficiency Percentage": {
+    "category": "Completion",
+    "db_columns": [
+      "pack_efficiency_percentage"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Pack Efficiency Percentage",
+    "pattern": null,
+    "required": false,
+    "row_number": 119,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Gravel Packing",
+    "table": "completion_interval",
+    "unit": "%",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "both",
+        "unit": "%"
+      }
+    ],
+    "unit_column": null,
+    "visibility": {
+      "hide": [
+        {
+          "parameter": "Pack Efficiency Source",
+          "value": "None"
+        }
+      ],
+      "show": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "OHGP"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "CHGP"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "OHGP"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "CHGP"
+        }
+      ],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Gravel Packing::Pack Efficiency Source": {
+    "category": "Completion",
+    "db_columns": [
+      "pack_efficiency_source"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Gravel Pack Log",
+      "Gauge Analysis",
+      "Volumetrics",
+      "None"
+    ],
+    "parameter": "Pack Efficiency Source",
+    "pattern": null,
+    "required": false,
+    "row_number": 118,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Gravel Packing",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "OHGP"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "CHGP"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "OHGP"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "CHGP"
+        }
+      ],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Gravel Packing::Perf Packing": {
+    "category": "Completion",
+    "db_columns": [
+      "perf_packing"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Perf Packing",
+    "pattern": null,
+    "required": false,
+    "row_number": 112,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Gravel Packing",
+    "table": "completion_interval",
+    "unit": "lbs/ft",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1.4881639435695537,
+        "system": "Field",
+        "unit": "lbs/ft"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "kg/m"
+      }
+    ],
+    "unit_column": "perf_packing_unit",
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "CHGP"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "CHGP"
+        }
+      ],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Gravel Packing::Placement Issues": {
+    "category": "Completion",
+    "db_columns": [
+      "placement_issues"
+    ],
+    "db_type": "Boolean",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "parameter": "Placement Issues",
+    "pattern": null,
+    "required": false,
+    "row_number": 120,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Gravel Packing",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Gravel Packing::Placement Method": {
+    "category": "Completion",
+    "db_columns": [
+      "placement_method"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Shunt",
+      "Circ Pack"
+    ],
+    "parameter": "Placement Method",
+    "pattern": null,
+    "required": false,
+    "row_number": 102,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Gravel Packing",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "OHGP"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "OHGP"
+        }
+      ],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Gravel Packing::Proppant / Unit Length": {
+    "category": "Completion",
+    "db_columns": [
+      "proppant_unit_length"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Proppant / Unit Length",
+    "pattern": null,
+    "required": false,
+    "row_number": 107,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Gravel Packing",
+    "table": "completion_interval",
+    "unit": "lbs/ft",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1.4881639435695537,
+        "system": "Field",
+        "unit": "lbs/ft"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "kg/m"
+      }
+    ],
+    "unit_column": "proppant_unit_length_unit",
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Cased Hole"
+        }
+      ],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Gravel Packing::Proppant Size": {
+    "category": "Completion",
+    "db_columns": [
+      "proppant_size"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "16/20",
+      "16/30",
+      "20/40",
+      "30/50",
+      "40/60",
+      "40/70",
+      "35 Monomesh",
+      "25 Monomesh",
+      "40 Monomesh",
+      "45 Monomesh"
+    ],
+    "parameter": "Proppant Size",
+    "pattern": null,
+    "required": false,
+    "row_number": 106,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Gravel Packing",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Gravel Packing::Proppant Type": {
+    "category": "Completion",
+    "db_columns": [
+      "proppant_type"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Natural Sand",
+      "Ceramic Proppant"
+    ],
+    "parameter": "Proppant Type",
+    "pattern": null,
+    "required": false,
+    "row_number": 105,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Gravel Packing",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Gravel Packing::Return Percentage": {
+    "category": "Completion",
+    "db_columns": [
+      "return_percentage"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Return Percentage",
+    "pattern": null,
+    "required": false,
+    "row_number": 116,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Gravel Packing",
+    "table": "completion_interval",
+    "unit": "%",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "both",
+        "unit": "%"
+      }
+    ],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "OHGP"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "CHGP"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "OHGP"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "CHGP"
+        }
+      ],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Gravel Packing::Shunt Tubes": {
+    "category": "Completion",
+    "db_columns": [
+      "shunt_tubes"
+    ],
+    "db_type": "Boolean",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "parameter": "Shunt Tubes",
+    "pattern": null,
+    "required": false,
+    "row_number": 104,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Gravel Packing",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [
+        {
+          "parameter": "Placement Method",
+          "value": "Circ Pack"
+        }
+      ],
+      "show": [
+        {
+          "parameter": "Placement Method",
+          "value": "Shunt"
+        }
+      ],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Liners and Screens::Blank pipe run across non-pay sections instead of screens?": {
+    "category": "Completion",
+    "db_columns": [
+      "blank_pipe_run_across_non_pay_sections_instead_of_screens"
+    ],
+    "db_type": "Boolean",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "parameter": "Blank pipe run across non-pay sections instead of screens?",
+    "pattern": null,
+    "required": false,
+    "row_number": 100,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Liners and Screens",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        }
+      ],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Liners and Screens::Did screens get to Target Setting Depth": {
+    "category": "Completion",
+    "db_columns": [
+      "did_screens_get_to_target_setting_depth"
+    ],
+    "db_type": "Boolean",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "parameter": "Did screens get to Target Setting Depth",
+    "pattern": null,
+    "required": false,
+    "row_number": 99,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Liners and Screens",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "OHGP"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "OHGP"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        }
+      ],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Liners and Screens::Filter Media Size": {
+    "category": "Completion",
+    "db_columns": [
+      "filter_media_size"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Filter Media Size",
+    "pattern": null,
+    "required": false,
+    "row_number": 93,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Liners and Screens",
+    "table": "completion_interval",
+    "unit": "micron",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "both",
+        "unit": "micron"
+      }
+    ],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Liners and Screens::Fluid Type Left in OH at end of Completion": {
+    "category": "Completion",
+    "db_columns": [
+      "fluid_type_left_in_oh_at_end_of_completion"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Completion Brine",
+      "Reservoir Drill-In Fluid",
+      "Filter-Cake Breaker Fluid",
+      "Produced Fluid / Hydrocarbon",
+      "Mixed / Contaminated Fluid"
+    ],
+    "parameter": "Fluid Type Left in OH at end of Completion",
+    "pattern": null,
+    "required": false,
+    "row_number": 95,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Liners and Screens",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        }
+      ],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Liners and Screens::ICD / AICD": {
+    "category": "Completion",
+    "db_columns": [
+      "icd_aicd"
+    ],
+    "db_type": "Boolean",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "parameter": "ICD / AICD",
+    "pattern": null,
+    "required": false,
+    "row_number": 91,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Liners and Screens",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "OHGP"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "OHGP"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        }
+      ],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Liners and Screens::If screens ran in mud, was mud removed once screens on bottom?": {
+    "category": "Completion",
+    "db_columns": [
+      "if_screens_ran_in_mud_was_mud_removed_once_screens_on_bottom"
+    ],
+    "db_type": "Boolean",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "parameter": "If screens ran in mud, was mud removed once screens on bottom?",
+    "pattern": null,
+    "required": false,
+    "row_number": 98,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Liners and Screens",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "OHGP"
+        },
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "SAS"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "OHGP"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "SAS"
+        }
+      ],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Liners and Screens::Screen Base Pipe Size": {
+    "category": "Completion",
+    "db_columns": [
+      "screen_base_pipe_size"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Screen Base Pipe Size",
+    "pattern": null,
+    "required": false,
+    "row_number": 94,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Liners and Screens",
+    "table": "completion_interval",
+    "unit": "inch",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 2.54,
+        "system": "Field",
+        "unit": "inch"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "cm"
+      }
+    ],
+    "unit_column": "screen_base_pipe_size_unit",
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Liners and Screens::Screen Gauge": {
+    "category": "Completion",
+    "db_columns": [
+      "screen_gauge"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Screen Gauge",
+    "pattern": null,
+    "required": false,
+    "row_number": 92,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Liners and Screens",
+    "table": "completion_interval",
+    "unit": "gauge or micron",
+    "unit_choices": [
+      {
+        "group": "opening",
+        "offset": 0,
+        "scale": 25.4,
+        "system": "Field",
+        "unit": "screen gauge"
+      },
+      {
+        "group": "opening",
+        "offset": 0,
+        "scale": 1,
+        "system": "both",
+        "unit": "micron"
+      }
+    ],
+    "unit_column": "screen_gauge_unit",
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Liners and Screens::Screen RIH Fluid Type in Casing": {
+    "category": "Completion",
+    "db_columns": [
+      "screen_rih_fluid_type_in_casing"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Brine",
+      "OBM",
+      "WBM",
+      "Low/No Solids WBM",
+      "Low/No Solids OBM"
+    ],
+    "parameter": "Screen RIH Fluid Type in Casing",
+    "pattern": null,
+    "required": false,
+    "row_number": 96,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Liners and Screens",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Liners and Screens::Screen RIH Fluid Type in Open-Hole": {
+    "category": "Completion",
+    "db_columns": [
+      "screen_rih_fluid_type_in_open_hole"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Brine",
+      "OBM",
+      "WBM",
+      "Low/No Solids WBM",
+      "Low/No Solids OBM"
+    ],
+    "parameter": "Screen RIH Fluid Type in Open-Hole",
+    "pattern": null,
+    "required": false,
+    "row_number": 97,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Liners and Screens",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Open Hole"
+        }
+      ],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Liners and Screens::Screen Size Selection Method": {
+    "category": "Completion",
+    "db_columns": [
+      "screen_size_selection_method"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Screen retention test",
+      "Rule of thumb",
+      "Company standard"
+    ],
+    "parameter": "Screen Size Selection Method",
+    "pattern": null,
+    "required": false,
+    "row_number": 101,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Liners and Screens",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Liners and Screens::Screen Type": {
+    "category": "Completion",
+    "db_columns": [
+      "screen_type"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Plain Slotted Liners",
+      "Wire-Wrapped Screens (WWS)",
+      "Premium Mesh Screen",
+      "Prepacked Screens",
+      "Metal-Fiber / Wool Screen",
+      "Ceramic Screen",
+      "Other Erosion Resistant Screen",
+      "Other"
+    ],
+    "parameter": "Screen Type",
+    "pattern": null,
+    "required": false,
+    "row_number": 90,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Liners and Screens",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [
+        {
+          "parameter": "OH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        },
+        {
+          "parameter": "CH Sand Control Selected Method",
+          "value": "Cased and Perforated"
+        }
+      ],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::OH Drilling Details::Additional Bridging Agent": {
+    "category": "Completion",
+    "db_columns": [
+      "additional_bridging_agent"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "CaCO3",
+      "Other",
+      "None"
+    ],
+    "parameter": "Additional Bridging Agent",
+    "pattern": null,
+    "required": false,
+    "row_number": 73,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "OH Drilling Details",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Open Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::OH Drilling Details::Bridging Agent Loading": {
+    "category": "Completion",
+    "db_columns": [
+      "bridging_agent_loading"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Bridging Agent Loading",
+    "pattern": null,
+    "required": false,
+    "row_number": 75,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "OH Drilling Details",
+    "table": "completion_interval",
+    "unit": "lb/bbl",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 2.8530101742118243,
+        "system": "Field",
+        "unit": "lb/bbl"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "kg/m\u00b3"
+      }
+    ],
+    "unit_column": "bridging_agent_loading_unit",
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Open Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::OH Drilling Details::Drill Bit Size": {
+    "category": "Completion",
+    "db_columns": [
+      "drill_bit_size"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Drill Bit Size",
+    "pattern": null,
+    "required": false,
+    "row_number": 69,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "OH Drilling Details",
+    "table": "completion_interval",
+    "unit": "in",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "both",
+        "unit": "in"
+      }
+    ],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Open Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::OH Drilling Details::Mud PSD D10/D25/D40/D50/D75/D90": {
+    "category": "Completion",
+    "db_columns": [
+      "mud_psd_d10",
+      "mud_psd_d25",
+      "mud_psd_d40",
+      "mud_psd_d50",
+      "mud_psd_d75",
+      "mud_psd_d90"
+    ],
+    "db_type": "Numeric",
+    "kind": "multi_number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Mud PSD D10/D25/D40/D50/D75/D90",
+    "pattern": null,
+    "required": false,
+    "row_number": 76,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "OH Drilling Details",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Open Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::OH Drilling Details::PST Test Volume": {
+    "category": "Completion",
+    "db_columns": [
+      "pst_test_volume"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "PST Test Volume",
+    "pattern": null,
+    "required": false,
+    "row_number": 77,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "OH Drilling Details",
+    "table": "completion_interval",
+    "unit": "L",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "both",
+        "unit": "L"
+      }
+    ],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Open Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::OH Drilling Details::Reservoir Drilling Fluid Density": {
+    "category": "Completion",
+    "db_columns": [
+      "reservoir_drilling_fluid_density"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Reservoir Drilling Fluid Density",
+    "pattern": null,
+    "required": false,
+    "row_number": 71,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "OH Drilling Details",
+    "table": "completion_interval",
+    "unit": "ppg",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.11982642731689663,
+        "system": "Field",
+        "unit": "ppg"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "g/cm\u00b3"
+      }
+    ],
+    "unit_column": "reservoir_drilling_fluid_density_unit",
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Open Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::OH Drilling Details::Reservoir Drilling Fluid Type": {
+    "category": "Completion",
+    "db_columns": [
+      "reservoir_drilling_fluid_type"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "OBM",
+      "WBM",
+      "OBM Acid Soluble",
+      "WBM Acid Soluble"
+    ],
+    "parameter": "Reservoir Drilling Fluid Type",
+    "pattern": null,
+    "required": false,
+    "row_number": 70,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "OH Drilling Details",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Open Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::OH Drilling Details::Weighting Agent": {
+    "category": "Completion",
+    "db_columns": [
+      "weighting_agent"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "API Barite",
+      "UFG Barite",
+      "Calcium Carbonate",
+      "Hematite",
+      "Other",
+      "None"
+    ],
+    "parameter": "Weighting Agent",
+    "pattern": null,
+    "required": false,
+    "row_number": 72,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "OH Drilling Details",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Open Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::OH Drilling Details::Weighting Agent Loading": {
+    "category": "Completion",
+    "db_columns": [
+      "weighting_agent_loading"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Weighting Agent Loading",
+    "pattern": null,
+    "required": false,
+    "row_number": 74,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "OH Drilling Details",
+    "table": "completion_interval",
+    "unit": "lb/bbl",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 2.8530101742118243,
+        "system": "Field",
+        "unit": "lb/bbl"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "kg/m\u00b3"
+      }
+    ],
+    "unit_column": "weighting_agent_loading_unit",
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Open Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::Open Hole Details::Casing Size above OH": {
+    "category": "Completion",
+    "db_columns": [
+      "casing_size_above_oh"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Casing Size above OH",
+    "pattern": null,
+    "required": false,
+    "row_number": 63,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Open Hole Details",
+    "table": "completion_interval",
+    "unit": "inch",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 2.54,
+        "system": "Field",
+        "unit": "inch"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "cm"
+      }
+    ],
+    "unit_column": "casing_size_above_oh_unit",
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Open Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::Open Hole Details::Filter cake breaker placement": {
+    "category": "Completion",
+    "db_columns": [
+      "filter_cake_breaker_placement"
+    ],
+    "db_type": "Boolean",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Used",
+      "Not used"
+    ],
+    "parameter": "Filter cake breaker placement",
+    "pattern": null,
+    "required": false,
+    "row_number": 67,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Open Hole Details",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Open Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::Open Hole Details::Gross Open Hole Length": {
+    "category": "Completion",
+    "db_columns": [
+      "gross_open_hole_length"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Gross Open Hole Length",
+    "pattern": null,
+    "required": false,
+    "row_number": 65,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Open Hole Details",
+    "table": "completion_interval",
+    "unit": "ft",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.3048,
+        "system": "Field",
+        "unit": "ft"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "m"
+      }
+    ],
+    "unit_column": "gross_open_hole_length_unit",
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Open Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::Open Hole Details::Hole Size": {
+    "category": "Completion",
+    "db_columns": [
+      "hole_size"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Hole Size",
+    "pattern": null,
+    "required": false,
+    "row_number": 64,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Open Hole Details",
+    "table": "completion_interval",
+    "unit": "inch",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 2.54,
+        "system": "Field",
+        "unit": "inch"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "cm"
+      }
+    ],
+    "unit_column": "hole_size_unit",
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Open Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::Open Hole Details::Net Pay Length": {
+    "category": "Completion",
+    "db_columns": [
+      "net_pay_length"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Net Pay Length",
+    "pattern": null,
+    "required": false,
+    "row_number": 66,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Open Hole Details",
+    "table": "completion_interval",
+    "unit": "ft",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.3048,
+        "system": "Field",
+        "unit": "ft"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "m"
+      }
+    ],
+    "unit_column": "net_pay_length_unit",
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Open Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::Open Hole Details::Open Hole Packers deployed": {
+    "category": "Completion",
+    "db_columns": [
+      "open_hole_packers_deployed"
+    ],
+    "db_type": "Boolean",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "parameter": "Open Hole Packers deployed",
+    "pattern": null,
+    "required": false,
+    "row_number": 68,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Open Hole Details",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Open Hole"
+        }
+      ]
+    }
+  },
+  "completion_interval::Completion::Sand Control Details::CH Sand Control Selected Method": {
+    "category": "Completion",
+    "db_columns": [
+      "ch_sand_control_selected_method"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "CHFP",
+      "CHGP",
+      "Cased and Perforated"
+    ],
+    "parameter": "CH Sand Control Selected Method",
+    "pattern": null,
+    "required": false,
+    "row_number": 88,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Sand Control Details",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Cased Hole"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Sand Control Details::OH Sand Control Selected Method": {
+    "category": "Completion",
+    "db_columns": [
+      "oh_sand_control_selected_method"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "OHGP",
+      "OHFP",
+      "SAS"
+    ],
+    "parameter": "OH Sand Control Selected Method",
+    "pattern": null,
+    "required": false,
+    "row_number": 87,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Sand Control Details",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Completion Type",
+          "value": "Open Hole"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "completion_interval::Completion::Sand Control Details::Sand Control Decision Justification": {
+    "category": "Completion",
+    "db_columns": [
+      "sand_control_decision_justification"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Uncertain Sand Risk / Conservative Design",
+      "Offset Well Experience",
+      "Core-Based Geomechanical Analysis",
+      "Operational Constraint",
+      "Regulatory Requirement",
+      "Completion Type Standardization",
+      "Unknown / Not Documented"
+    ],
+    "parameter": "Sand Control Decision Justification",
+    "pattern": null,
+    "required": false,
+    "row_number": 89,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Sand Control Details",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "completion_interval::Sand Bodies::Sand Bodies::Number of sand bodies": {
+    "category": "Sand Bodies",
+    "db_columns": [
+      "number_of_sand_bodies"
+    ],
+    "db_type": "Integer",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": 10,
+    "min_length": null,
+    "min_value": 1,
+    "options": [],
+    "parameter": "Number of sand bodies",
+    "pattern": null,
+    "required": true,
+    "row_number": 121,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": 1,
+    "subcategory": "Sand Bodies",
+    "table": "completion_interval",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "completion_interval::Wellbore::Wellbore properties::Well Deviation": {
+    "category": "Wellbore",
+    "db_columns": [
+      "well_deviation"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": 90,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Well Deviation",
+    "pattern": null,
+    "required": false,
+    "row_number": 60,
+    "same_code_as": null,
+    "scope": "completion_interval",
+    "step": null,
+    "subcategory": "Wellbore properties",
+    "table": "completion_interval",
+    "unit": "degrees",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "both",
+        "unit": "degrees"
+      }
+    ],
+    "unit_column": null
+  },
+  "lateral::Lateral::Lateral Details::Number of Completion Intervals": {
+    "category": "Lateral",
+    "db_columns": [
+      "number_of_completion_intervals"
+    ],
+    "db_type": "Integer",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": 10,
+    "min_length": null,
+    "min_value": 1,
+    "options": [],
+    "parameter": "Number of Completion Intervals",
+    "pattern": null,
+    "required": true,
+    "row_number": 59,
+    "same_code_as": null,
+    "scope": "lateral",
+    "step": 1,
+    "subcategory": "Lateral Details",
+    "table": "well_lateral",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "lateral::Lateral::Lateral Details::TD, MD": {
+    "category": "Lateral",
+    "db_columns": [
+      "td_md"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "TD, MD",
+    "pattern": null,
+    "required": true,
+    "row_number": 57,
+    "same_code_as": null,
+    "scope": "lateral",
+    "step": null,
+    "subcategory": "Lateral Details",
+    "table": "well_lateral",
+    "unit": "ft",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.3048,
+        "system": "Field",
+        "unit": "ft"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "m"
+      }
+    ],
+    "unit_column": "td_md_unit"
+  },
+  "lateral::Lateral::Lateral Details::TD, TVD (RKB)": {
+    "category": "Lateral",
+    "db_columns": [
+      "td_tvd_rkb"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "TD, TVD (RKB)",
+    "pattern": null,
+    "required": true,
+    "row_number": 58,
+    "same_code_as": null,
+    "scope": "lateral",
+    "step": null,
+    "subcategory": "Lateral Details",
+    "table": "well_lateral",
+    "unit": "ft",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.3048,
+        "system": "Field",
+        "unit": "ft"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "m"
+      }
+    ],
+    "unit_column": "td_tvd_rkb_unit"
+  },
+  "sand_body::Pre-production and cleanup::Pre-production and cleanup details::Percentage of ideal PI or skin achieved": {
+    "category": "Pre-production and cleanup",
+    "db_columns": [
+      "percentage_of_ideal_pi_or_skin_achieved"
+    ],
+    "db_type": "Integer",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Percentage of ideal PI or skin achieved",
+    "pattern": null,
+    "required": false,
+    "row_number": 125,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": 1,
+    "subcategory": "Pre-production and cleanup details",
+    "table": "sand_body",
+    "unit": "%",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "both",
+        "unit": "%"
+      }
+    ],
+    "unit_column": null
+  },
+  "sand_body::Pre-production and cleanup::Pre-production and cleanup details::Remedial Acid Helped Productivity": {
+    "category": "Pre-production and cleanup",
+    "db_columns": [
+      "remedial_acid_helped_productivity"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Yes",
+      "No",
+      "Partially",
+      "Unknown",
+      "Not Applicable"
+    ],
+    "parameter": "Remedial Acid Helped Productivity",
+    "pattern": null,
+    "required": false,
+    "row_number": 123,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Pre-production and cleanup details",
+    "table": "sand_body",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "sand_body::Pre-production and cleanup::Pre-production and cleanup details::Remedial Acid Pumped as Productivity was Below Expectation": {
+    "category": "Pre-production and cleanup",
+    "db_columns": [
+      "remedial_acid_pumped_as_productivity_was_below_expectation"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Yes",
+      "No",
+      "Unknown",
+      "Not Applicable"
+    ],
+    "parameter": "Remedial Acid Pumped as Productivity was Below Expectation",
+    "pattern": null,
+    "required": false,
+    "row_number": 122,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Pre-production and cleanup details",
+    "table": "sand_body",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "sand_body::Pre-production and cleanup::Pre-production and cleanup details::Remedial Acid Type": {
+    "category": "Pre-production and cleanup",
+    "db_columns": [
+      "remedial_acid_type"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Organic",
+      "Inorganic",
+      "Mud acid",
+      "Blend",
+      "Other",
+      "Unknown",
+      "Not applicable"
+    ],
+    "parameter": "Remedial Acid Type",
+    "pattern": null,
+    "required": false,
+    "row_number": 124,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Pre-production and cleanup details",
+    "table": "sand_body",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Condensate-to-Gas Ratio (CGR)": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "condensate_to_gas_ratio_cgr"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Condensate-to-Gas Ratio (CGR)",
+    "pattern": null,
+    "required": false,
+    "row_number": 151,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "stb/MMscf",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 5.614583333333333,
+        "system": "Field",
+        "unit": "stb/MMscf"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "Sm\u00b3/10\u2076 Sm\u00b3"
+      }
+    ],
+    "unit_column": "condensate_to_gas_ratio_cgr_unit",
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Fluid Type",
+          "value": "Condensate"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Core Derived Min Rock UCS": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "core_derived_min_rock_ucs"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Core Derived Min Rock UCS",
+    "pattern": null,
+    "required": false,
+    "row_number": 130,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "psi",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.0689475729316836,
+        "system": "Field",
+        "unit": "psi"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "bar"
+      }
+    ],
+    "unit_column": "core_derived_min_rock_ucs_unit"
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Core Derived P50 Rock UCS": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "core_derived_p50_rock_ucs"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Core Derived P50 Rock UCS",
+    "pattern": null,
+    "required": false,
+    "row_number": 131,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "psi",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.0689475729316836,
+        "system": "Field",
+        "unit": "psi"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "bar"
+      }
+    ],
+    "unit_column": "core_derived_p50_rock_ucs_unit"
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Dew Point Pressure (Pd)": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "dew_point_pressure_pd"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Dew Point Pressure (Pd)",
+    "pattern": null,
+    "required": false,
+    "row_number": 150,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "psi",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.0689475729316836,
+        "system": "Field",
+        "unit": "psi"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "bar"
+      }
+    ],
+    "unit_column": "dew_point_pressure_pd_unit",
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Fluid Type",
+          "value": "Condensate"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Fines Content (Sub 44 microns)": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "fines_content_sub_44_microns"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Fines Content (Sub 44 microns)",
+    "pattern": null,
+    "required": false,
+    "row_number": 138,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "%",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "both",
+        "unit": "%"
+      }
+    ],
+    "unit_column": null
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Fluid Type": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "fluid_type"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Oil",
+      "Condensate",
+      "Wet Gas",
+      "Dry Gas"
+    ],
+    "parameter": "Fluid Type",
+    "pattern": null,
+    "required": false,
+    "row_number": 145,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Frac gradient": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "frac_gradient"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Frac gradient",
+    "pattern": null,
+    "required": false,
+    "row_number": 152,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "ppg",
+    "unit_choices": [
+      {
+        "group": "gradient",
+        "offset": 0,
+        "scale": 0.011750958334472443,
+        "system": "Field",
+        "unit": "ppg"
+      },
+      {
+        "group": "gradient",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "bar/m"
+      }
+    ],
+    "unit_column": "frac_gradient_unit"
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Gas Formation Volume Factor (Bg) at downhole conditions": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "gas_formation_volume_factor_bg_at_downhole_conditions"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Gas Formation Volume Factor (Bg) at downhole conditions",
+    "pattern": null,
+    "required": false,
+    "row_number": 146,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "res ft\u00b3/scf or rb/scf",
+    "unit_choices": [
+      {
+        "group": "gas_fvf",
+        "offset": 0,
+        "scale": 1,
+        "system": "Field",
+        "unit": "res ft\u00b3/scf"
+      },
+      {
+        "group": "gas_fvf",
+        "offset": 0,
+        "scale": 5.614583333333333,
+        "system": "Field",
+        "unit": "rb/scf"
+      },
+      {
+        "group": "gas_fvf",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "m\u00b3 reservoir/Sm\u00b3 gas"
+      }
+    ],
+    "unit_column": "gas_formation_volume_factor_bg_at_downhole_conditions_unit",
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Fluid Type",
+          "value": "Condensate"
+        },
+        {
+          "parameter": "Fluid Type",
+          "value": "Wet Gas"
+        },
+        {
+          "parameter": "Fluid Type",
+          "value": "Dry Gas"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Initial PI of the sand body": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "initial_pi_of_the_sand_body"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Initial PI of the sand body",
+    "pattern": null,
+    "required": false,
+    "row_number": 139,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "stb/d/psi or mmscf/d/psi",
+    "unit_basis": {
+      "by_answer": {
+        "Condensate": "gas",
+        "Dry Gas": "gas",
+        "Oil": "liquid",
+        "Wet Gas": "gas"
+      },
+      "fallback": {
+        "by_answer": {
+          "Gas Condensate Producer": "gas",
+          "Gas Producer": "gas",
+          "Oil Producer": "liquid"
+        },
+        "parameter": "Well type"
+      },
+      "parameter": "Fluid Type"
+    },
+    "unit_choices": [
+      {
+        "group": "liquid",
+        "offset": 0,
+        "scale": 2.305915758420269,
+        "system": "Field",
+        "unit": "stb/d/psi"
+      },
+      {
+        "group": "gas",
+        "offset": 0,
+        "scale": 410701.1369357066,
+        "system": "Field",
+        "unit": "MMSCF/d/psi"
+      },
+      {
+        "group": "liquid",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "Sm\u00b3 liquid/d/bar"
+      },
+      {
+        "group": "gas",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "Sm\u00b3 gas/d/bar"
+      }
+    ],
+    "unit_column": "initial_pi_of_the_sand_body_unit"
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Initial Total Skin from PTA": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "initial_total_skin_from_pta"
+    ],
+    "db_type": "Integer",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Initial Total Skin from PTA",
+    "pattern": null,
+    "required": false,
+    "row_number": 144,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": 1,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Oil Bubble Point (Pb)": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "oil_bubble_point_pb"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Oil Bubble Point (Pb)",
+    "pattern": null,
+    "required": false,
+    "row_number": 148,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "psi",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.0689475729316836,
+        "system": "Field",
+        "unit": "psi"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "bar"
+      }
+    ],
+    "unit_column": "oil_bubble_point_pb_unit",
+    "visibility": {
+      "hide": [
+        {
+          "parameter": "Fluid Type",
+          "value": "Condensate"
+        },
+        {
+          "parameter": "Fluid Type",
+          "value": "Wet Gas"
+        },
+        {
+          "parameter": "Fluid Type",
+          "value": "Dry Gas"
+        }
+      ],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Oil Formation Volume Factor (Bo) at downhole conditions": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "oil_formation_volume_factor_bo_at_downhole_conditions"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Oil Formation Volume Factor (Bo) at downhole conditions",
+    "pattern": null,
+    "required": false,
+    "row_number": 146,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "rb/STB",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "Field",
+        "unit": "rb/STB"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "m\u00b3 reservoir/m\u00b3 stock tank"
+      }
+    ],
+    "unit_column": "oil_formation_volume_factor_bo_at_downhole_conditions_unit",
+    "visibility": {
+      "hide": [
+        {
+          "parameter": "Fluid Type",
+          "value": "Condensate"
+        },
+        {
+          "parameter": "Fluid Type",
+          "value": "Wet Gas"
+        },
+        {
+          "parameter": "Fluid Type",
+          "value": "Dry Gas"
+        }
+      ],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::PSD D10/D25/D40/D50/D75/D90": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "psd_d10",
+      "psd_d25",
+      "psd_d40",
+      "psd_d50",
+      "psd_d75",
+      "psd_d90"
+    ],
+    "db_type": "Numeric",
+    "kind": "multi_number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "PSD D10/D25/D40/D50/D75/D90",
+    "pattern": null,
+    "required": false,
+    "row_number": 137,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "micron",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "both",
+        "unit": "micron"
+      }
+    ],
+    "unit_column": null
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::PSD Measurement Method": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "psd_measurement_method"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "LPSA",
+      "Sieve"
+    ],
+    "parameter": "PSD Measurement Method",
+    "pattern": null,
+    "required": false,
+    "row_number": 136,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Permeability": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "permeability"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Permeability",
+    "pattern": null,
+    "required": false,
+    "row_number": 141,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "md",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "both",
+        "unit": "md"
+      }
+    ],
+    "unit_column": null
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Porosity": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "porosity"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Porosity",
+    "pattern": null,
+    "required": false,
+    "row_number": 140,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "%",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "both",
+        "unit": "%"
+      }
+    ],
+    "unit_column": null
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Producing Fluid Viscosity": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "producing_fluid_viscosity"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Producing Fluid Viscosity",
+    "pattern": null,
+    "required": false,
+    "row_number": 147,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "cP",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.001,
+        "system": "Field",
+        "unit": "cP"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "Pa\u00b7s"
+      }
+    ],
+    "unit_column": "producing_fluid_viscosity_unit"
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Reservoir Pressure at Time of Completion": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "reservoir_pressure_at_time_of_completion"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Reservoir Pressure at Time of Completion",
+    "pattern": null,
+    "required": false,
+    "row_number": 127,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "psi",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.0689475729316836,
+        "system": "Field",
+        "unit": "psi"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "bar"
+      }
+    ],
+    "unit_column": "reservoir_pressure_at_time_of_completion_unit"
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Reservoir Temperature": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "reservoir_temperature"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Reservoir Temperature",
+    "pattern": null,
+    "required": false,
+    "row_number": 129,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "degF",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": -17.77777777777778,
+        "scale": 0.5555555555555556,
+        "system": "Field",
+        "unit": "degF"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "\u00b0C"
+      }
+    ],
+    "unit_column": "reservoir_temperature_unit"
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Reservoir pressure at first sand production": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "reservoir_pressure_at_first_sand_production"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Reservoir pressure at first sand production",
+    "pattern": null,
+    "required": false,
+    "row_number": 128,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "psi",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.0689475729316836,
+        "system": "Field",
+        "unit": "psi"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "bar"
+      }
+    ],
+    "unit_column": "reservoir_pressure_at_first_sand_production_unit"
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Rock compressibility at first sand production": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "rock_compressibility_at_first_sand_production"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Rock compressibility at first sand production",
+    "pattern": null,
+    "required": false,
+    "row_number": 134,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "microsips",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 14.503773773020923,
+        "system": "Field",
+        "unit": "microsips"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "10\u207b\u2076/bar"
+      }
+    ],
+    "unit_column": "rock_compressibility_at_first_sand_production_unit"
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Rock compressibility at initial reservoir pressure": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "rock_compressibility_at_initial_reservoir_pressure"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Rock compressibility at initial reservoir pressure",
+    "pattern": null,
+    "required": false,
+    "row_number": 133,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "microsips",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 14.503773773020923,
+        "system": "Field",
+        "unit": "microsips"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "10\u207b\u2076/bar"
+      }
+    ],
+    "unit_column": "rock_compressibility_at_initial_reservoir_pressure_unit"
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Shale Reactivity CEC": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "shale_reactivity_cec"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Shale Reactivity CEC",
+    "pattern": null,
+    "required": false,
+    "row_number": 132,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Solution Gas Ratio (Rs)": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "solution_gas_ratio_rs"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Solution Gas Ratio (Rs)",
+    "pattern": null,
+    "required": false,
+    "row_number": 149,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "scf/stb",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.17810760667903527,
+        "system": "Field",
+        "unit": "scf/stb"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "Sm\u00b3/Sm\u00b3"
+      }
+    ],
+    "unit_column": "solution_gas_ratio_rs_unit",
+    "visibility": {
+      "hide": [
+        {
+          "parameter": "Fluid Type",
+          "value": "Condensate"
+        },
+        {
+          "parameter": "Fluid Type",
+          "value": "Wet Gas"
+        },
+        {
+          "parameter": "Fluid Type",
+          "value": "Dry Gas"
+        }
+      ],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Source of sand sample": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "source_of_sand_sample"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "cores",
+      "bottom-hole sand sample",
+      "surface sample",
+      "analog well"
+    ],
+    "parameter": "Source of sand sample",
+    "pattern": null,
+    "required": false,
+    "row_number": 135,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Virgin Reservoir Pressure at the top of the sand body": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "virgin_reservoir_pressure_at_the_top_of_the_sand_body"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Virgin Reservoir Pressure at the top of the sand body",
+    "pattern": null,
+    "required": false,
+    "row_number": 126,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "psi",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.0689475729316836,
+        "system": "Field",
+        "unit": "psi"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "bar"
+      }
+    ],
+    "unit_column": "virgin_reservoir_pressure_at_the_top_of_the_sand_body_unit"
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::k.h from Log": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "k_h_from_log"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "k.h from Log",
+    "pattern": null,
+    "required": false,
+    "row_number": 143,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "md-ft",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.3048,
+        "system": "Field",
+        "unit": "md-ft"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "md-m"
+      }
+    ],
+    "unit_column": "k_h_from_log_unit"
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::k.h from PTA": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "k_h_from_pta"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "k.h from PTA",
+    "pattern": null,
+    "required": false,
+    "row_number": 142,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "md-ft",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.3048,
+        "system": "Field",
+        "unit": "md-ft"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "md-m"
+      }
+    ],
+    "unit_column": "k_h_from_pta_unit"
+  },
+  "well::General Information::Data Origin & Disclosure::Data confidence level": {
+    "category": "General Information",
+    "db_columns": [
+      "data_confidence_level"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "High",
+      "Mid",
+      "Low"
+    ],
+    "parameter": "Data confidence level",
+    "pattern": null,
+    "required": false,
+    "row_number": 2,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Data Origin & Disclosure",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::General Information::Data Origin & Disclosure::Data source": {
+    "category": "General Information",
+    "db_columns": [
+      "data_source"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Operator",
+      "Service Company",
+      "Report",
+      "SPE Paper",
+      "Public Data"
+    ],
+    "parameter": "Data source",
+    "pattern": null,
+    "required": false,
+    "row_number": 1,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Data Origin & Disclosure",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::General Information::Data Origin & Disclosure::Notes / comments": {
+    "category": "General Information",
+    "db_columns": [
+      "notes_comments"
+    ],
+    "db_type": "Text",
+    "kind": "text",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Notes / comments",
+    "pattern": null,
+    "required": false,
+    "row_number": 3,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Data Origin & Disclosure",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Failure Confirmation::Sand Control Failure": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "sand_control_failure"
+    ],
+    "db_type": "Boolean",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "parameter": "Sand Control Failure",
+    "pattern": null,
+    "required": true,
+    "row_number": 15,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Failure Confirmation",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Current well status": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "current_well_status"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Flowing Unrestricted by Sand",
+      "Flowing Restricted by Sand",
+      "Shut-in Due to Sand",
+      "Shut in due to reasons other than sand",
+      "Not Producing"
+    ],
+    "parameter": "Current well status",
+    "pattern": null,
+    "required": false,
+    "row_number": 37,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Date of complete well failure": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "date_of_complete_well_failure"
+    ],
+    "db_type": "Date",
+    "kind": "date",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Date of complete well failure",
+    "pattern": null,
+    "required": false,
+    "row_number": 20,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Date of first choke back": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "date_of_first_choke_back"
+    ],
+    "db_type": "Date",
+    "kind": "date",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Date of first choke back",
+    "pattern": null,
+    "required": false,
+    "row_number": 18,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Date of first indication of sand control failure": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "date_of_first_indication_of_sand_control_failure"
+    ],
+    "db_type": "Date",
+    "kind": "date",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Date of first indication of sand control failure",
+    "pattern": null,
+    "required": false,
+    "row_number": 17,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Date of well shut-in due to sand": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "date_of_well_shut_in_due_to_sand"
+    ],
+    "db_type": "Date",
+    "kind": "date",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Date of well shut-in due to sand",
+    "pattern": null,
+    "required": false,
+    "row_number": 19,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Did sanding start immediately after water breakthrough": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "did_sanding_start_immediately_after_water_breakthrough"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "parameter": "Did sanding start immediately after water breakthrough",
+    "pattern": null,
+    "required": false,
+    "row_number": 23,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::First production date": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "first_production_date"
+    ],
+    "db_type": "Date",
+    "kind": "date",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "First production date",
+    "pattern": null,
+    "required": false,
+    "row_number": 38,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Gas Rate @ Shut-in": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "gas_rate_shut_in"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Gas Rate @ Shut-in",
+    "pattern": null,
+    "required": false,
+    "row_number": 43,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "mmscf/d",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 28316.846592000005,
+        "system": "Field",
+        "unit": "mmscf/d"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "Sm\u00b3/d"
+      }
+    ],
+    "unit_column": "gas_rate_shut_in_unit",
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Gas Rate @ The First Choke Back": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "gas_rate_the_first_choke_back"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Gas Rate @ The First Choke Back",
+    "pattern": null,
+    "required": false,
+    "row_number": 42,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "mmscf/d",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 28316.846592000005,
+        "system": "Field",
+        "unit": "mmscf/d"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "Sm\u00b3/d"
+      }
+    ],
+    "unit_column": "gas_rate_the_first_choke_back_unit",
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::How is sand production known?": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "how_is_sand_production_known"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Surface Solids Samples",
+      "ASD Response",
+      "Surface Equipment Erosion"
+    ],
+    "parameter": "How is sand production known?",
+    "pattern": null,
+    "required": true,
+    "row_number": 21,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Initial Mechanical / Completion skin": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "initial_mechanical_completion_skin"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Initial Mechanical / Completion skin",
+    "pattern": null,
+    "required": false,
+    "row_number": 31,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Initial PI": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "initial_pi"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Initial PI",
+    "pattern": null,
+    "required": false,
+    "row_number": 28,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "stb/d/psi or mmscf/d/psi",
+    "unit_basis": {
+      "by_answer": {
+        "Gas Condensate Producer": "gas",
+        "Gas Producer": "gas",
+        "Oil Producer": "liquid"
+      },
+      "parameter": "Well type"
+    },
+    "unit_choices": [
+      {
+        "group": "liquid",
+        "offset": 0,
+        "scale": 2.305915758420269,
+        "system": "Field",
+        "unit": "stb/d/psi"
+      },
+      {
+        "group": "gas",
+        "offset": 0,
+        "scale": 410701.1369357066,
+        "system": "Field",
+        "unit": "MMSCF/d/psi"
+      },
+      {
+        "group": "liquid",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "Sm\u00b3 liquid/d/bar"
+      },
+      {
+        "group": "gas",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "Sm\u00b3 gas/d/bar"
+      }
+    ],
+    "unit_column": "initial_pi_unit"
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Initial non-Darcy skin": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "initial_non_darcy_skin"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Initial non-Darcy skin",
+    "pattern": null,
+    "required": false,
+    "row_number": 30,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Initial total skin": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "initial_total_skin"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Initial total skin",
+    "pattern": null,
+    "required": false,
+    "row_number": 29,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Known sand face production chemistry issues": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "known_sand_face_production_chemistry_issues"
+    ],
+    "db_type": "Text",
+    "kind": "text",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Known sand face production chemistry issues",
+    "pattern": null,
+    "required": false,
+    "row_number": 50,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Last production date": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "last_production_date"
+    ],
+    "db_type": "Date",
+    "kind": "date",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Last production date",
+    "pattern": null,
+    "required": false,
+    "row_number": 39,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Lessons learned classification / RCFA outcomes": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "lessons_learned_classification_rcfa_outcomes"
+    ],
+    "db_type": "Text",
+    "kind": "text",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Lessons learned classification / RCFA outcomes",
+    "pattern": null,
+    "required": false,
+    "row_number": 36,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Max drawdown over well life": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "max_drawdown_over_well_life"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Max drawdown over well life",
+    "pattern": null,
+    "required": false,
+    "row_number": 51,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "psi",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.0689475729316836,
+        "system": "Field",
+        "unit": "psi"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "bar"
+      }
+    ],
+    "unit_column": "max_drawdown_over_well_life_unit"
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Mechanical / Completion skin after choke-back": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "mechanical_completion_skin_after_choke_back"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Mechanical / Completion skin after choke-back",
+    "pattern": null,
+    "required": false,
+    "row_number": 35,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Non-Darcy skin after choke-back": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "non_darcy_skin_after_choke_back"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Non-Darcy skin after choke-back",
+    "pattern": null,
+    "required": false,
+    "row_number": 34,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Oil Rate @ Shut-in": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "oil_rate_shut_in"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Oil Rate @ Shut-in",
+    "pattern": null,
+    "required": false,
+    "row_number": 41,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "stb/d",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.158987294928,
+        "system": "Field",
+        "unit": "stb/d"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "Sm\u00b3/d"
+      }
+    ],
+    "unit_column": "oil_rate_shut_in_unit",
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Oil Rate @ The First Choke Back": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "oil_rate_the_first_choke_back"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Oil Rate @ The First Choke Back",
+    "pattern": null,
+    "required": false,
+    "row_number": 40,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "stb/d",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.158987294928,
+        "system": "Field",
+        "unit": "stb/d"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "Sm\u00b3/d"
+      }
+    ],
+    "unit_column": "oil_rate_the_first_choke_back_unit",
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::P50 drawdown over well life": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "p50_drawdown_over_well_life"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "P50 drawdown over well life",
+    "pattern": null,
+    "required": false,
+    "row_number": 52,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "psi",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.0689475729316836,
+        "system": "Field",
+        "unit": "psi"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "bar"
+      }
+    ],
+    "unit_column": "p50_drawdown_over_well_life_unit"
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Peak gas rate": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "peak_gas_rate"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Peak gas rate",
+    "pattern": null,
+    "required": true,
+    "row_number": 47,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "mmscf/d",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 28316.846592000005,
+        "system": "Field",
+        "unit": "mmscf/d"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "Sm\u00b3/d"
+      }
+    ],
+    "unit_column": "peak_gas_rate_unit"
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Peak oil rate": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "peak_oil_rate"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Peak oil rate",
+    "pattern": null,
+    "required": true,
+    "row_number": 46,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "stb/d",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.158987294928,
+        "system": "Field",
+        "unit": "stb/d"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "Sm\u00b3/d"
+      }
+    ],
+    "unit_column": "peak_oil_rate_unit"
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Peak water cut": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "peak_water_cut"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Peak water cut",
+    "pattern": null,
+    "required": true,
+    "row_number": 49,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "%",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "both",
+        "unit": "%"
+      }
+    ],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Peak water rate": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "peak_water_rate"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Peak water rate",
+    "pattern": null,
+    "required": true,
+    "row_number": 48,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "stb/d",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.158987294928,
+        "system": "Field",
+        "unit": "stb/d"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "Sm\u00b3/d"
+      }
+    ],
+    "unit_column": "peak_water_rate_unit"
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Post shut-in oil/gas production rate response": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "post_shut_in_oil_gas_production_rate_response"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Same",
+      "Increased",
+      "Decreased",
+      "Variable",
+      "Unknown",
+      "Not applicable"
+    ],
+    "parameter": "Post shut-in oil/gas production rate response",
+    "pattern": null,
+    "required": false,
+    "row_number": 54,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Post-shut-in sand response": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "post_shut_in_sand_response"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Same",
+      "Increased",
+      "Decreased",
+      "Variable",
+      "Unknown",
+      "Not applicable"
+    ],
+    "parameter": "Post-shut-in sand response",
+    "pattern": null,
+    "required": false,
+    "row_number": 56,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Post-shut-in water-cut response": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "post_shut_in_water_cut_response"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Same",
+      "Increased",
+      "Decreased",
+      "Variable",
+      "Unknown",
+      "Not applicable"
+    ],
+    "parameter": "Post-shut-in water-cut response",
+    "pattern": null,
+    "required": false,
+    "row_number": 55,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Sand failure mechanism": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "sand_failure_mechanism"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Screen Plugging",
+      "Water Breakthrough",
+      "Flux (excessive perf fluid velocity)",
+      "Incomplete Gravel Pack",
+      "Compaction",
+      "Excessive Drawdown",
+      "Rapid Beanup",
+      "Hard Shut-in",
+      "Well Slugging",
+      "Intervention Induced Damage",
+      "Wrongly Sized Sand Control",
+      "No Sand Control Installed",
+      "Corrosion",
+      "Geomechanical / Compaction",
+      "Geomechanical / Other",
+      "Annular Convergent Flow (for stand alone screens)",
+      "Other",
+      "Unknown"
+    ],
+    "parameter": "Sand failure mechanism",
+    "pattern": null,
+    "required": true,
+    "row_number": 22,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Sand production rate at complete well failure": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "sand_production_rate_at_complete_well_failure"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Sand production rate at complete well failure",
+    "pattern": null,
+    "required": false,
+    "row_number": 27,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "pptb or lb/mmscf",
+    "unit_basis": {
+      "by_answer": {
+        "Gas Condensate Producer": "gas",
+        "Gas Producer": "gas",
+        "Oil Producer": "liquid"
+      },
+      "parameter": "Well type"
+    },
+    "unit_choices": [
+      {
+        "group": "liquid",
+        "offset": 0,
+        "scale": 2.8530101742118243,
+        "system": "Field",
+        "unit": "pptb"
+      },
+      {
+        "group": "gas",
+        "offset": 0,
+        "scale": 16.018463373960138,
+        "system": "Field",
+        "unit": "lb/MMSCF"
+      },
+      {
+        "group": "liquid",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "mg/L liquid"
+      },
+      {
+        "group": "gas",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "mg/Sm\u00b3 gas"
+      }
+    ],
+    "unit_column": "sand_production_rate_at_complete_well_failure_unit",
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand rate quantification",
+          "value": "Measurable"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Sand production rate at first choke back": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "sand_production_rate_at_first_choke_back"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Sand production rate at first choke back",
+    "pattern": null,
+    "required": false,
+    "row_number": 25,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "pptb or lb/mmscf",
+    "unit_basis": {
+      "by_answer": {
+        "Gas Condensate Producer": "gas",
+        "Gas Producer": "gas",
+        "Oil Producer": "liquid"
+      },
+      "parameter": "Well type"
+    },
+    "unit_choices": [
+      {
+        "group": "liquid",
+        "offset": 0,
+        "scale": 2.8530101742118243,
+        "system": "Field",
+        "unit": "pptb"
+      },
+      {
+        "group": "gas",
+        "offset": 0,
+        "scale": 16.018463373960138,
+        "system": "Field",
+        "unit": "lb/MMSCF"
+      },
+      {
+        "group": "liquid",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "mg/L liquid"
+      },
+      {
+        "group": "gas",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "mg/Sm\u00b3 gas"
+      }
+    ],
+    "unit_column": "sand_production_rate_at_first_choke_back_unit",
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand rate quantification",
+          "value": "Measurable"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Sand production rate at well shut-in due to sand": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "sand_production_rate_at_well_shut_in_due_to_sand"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Sand production rate at well shut-in due to sand",
+    "pattern": null,
+    "required": false,
+    "row_number": 26,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "pptb or lb/mmscf",
+    "unit_basis": {
+      "by_answer": {
+        "Gas Condensate Producer": "gas",
+        "Gas Producer": "gas",
+        "Oil Producer": "liquid"
+      },
+      "parameter": "Well type"
+    },
+    "unit_choices": [
+      {
+        "group": "liquid",
+        "offset": 0,
+        "scale": 2.8530101742118243,
+        "system": "Field",
+        "unit": "pptb"
+      },
+      {
+        "group": "gas",
+        "offset": 0,
+        "scale": 16.018463373960138,
+        "system": "Field",
+        "unit": "lb/MMSCF"
+      },
+      {
+        "group": "liquid",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "mg/L liquid"
+      },
+      {
+        "group": "gas",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "mg/Sm\u00b3 gas"
+      }
+    ],
+    "unit_column": "sand_production_rate_at_well_shut_in_due_to_sand_unit",
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand rate quantification",
+          "value": "Measurable"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Sand rate quantification": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "sand_rate_quantification"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Measurable",
+      "Unable to quantify",
+      "No sand"
+    ],
+    "parameter": "Sand rate quantification",
+    "pattern": null,
+    "required": true,
+    "row_number": 24,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Severity of sand production": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "severity_of_sand_production"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Minor (<0.2 lb/1000 bbl)",
+      "Moderate (0.2 to 2 lb/1000 bbl)",
+      "Severe (2 to 10 lb/1000 bbl)",
+      "Catastrophic (>10 lb/1000 bbl)",
+      "Minor (<0.01 lb/MMSCF)",
+      "Moderate (0.01 to 0.05 lb/MMSCF)",
+      "Severe (0.05 to 0.2 lb/MMSCF)",
+      "Catastrophic (>0.2 lb/MMscf)"
+    ],
+    "options_by": {
+      "Well type": {
+        "Gas Condensate Producer": [
+          "Minor (<0.01 lb/MMSCF)",
+          "Moderate (0.01 to 0.05 lb/MMSCF)",
+          "Severe (0.05 to 0.2 lb/MMSCF)",
+          "Catastrophic (>0.2 lb/MMscf)"
+        ],
+        "Gas Producer": [
+          "Minor (<0.01 lb/MMSCF)",
+          "Moderate (0.01 to 0.05 lb/MMSCF)",
+          "Severe (0.05 to 0.2 lb/MMSCF)",
+          "Catastrophic (>0.2 lb/MMscf)"
+        ],
+        "Oil Producer": [
+          "Minor (<0.2 lb/1000 bbl)",
+          "Moderate (0.2 to 2 lb/1000 bbl)",
+          "Severe (2 to 10 lb/1000 bbl)",
+          "Catastrophic (>10 lb/1000 bbl)"
+        ]
+      }
+    },
+    "parameter": "Severity of sand production",
+    "pattern": null,
+    "required": true,
+    "row_number": 16,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Total skin after choke-back": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "total_skin_after_choke_back"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Total skin after choke-back",
+    "pattern": null,
+    "required": false,
+    "row_number": 33,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Typical post-shut-in bean-up strategy": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "typical_post_shut_in_bean_up_strategy"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Gradual (\u2264 0.01 in/hr average increase in choke diameter)",
+      "Aggressive (> 0.01 in/hr, or a single increase \u2265 0.05 in within 1 hr)",
+      "Mixed (Both gradual and aggressive behavior occur during the evaluated period)",
+      "Unknown (Insufficient choke-size/time data)",
+      "Not applicable (No meaningful choke-management period exists)"
+    ],
+    "parameter": "Typical post-shut-in bean-up strategy",
+    "pattern": null,
+    "required": false,
+    "row_number": 53,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Water Rate @ Shut-in": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "water_rate_shut_in"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Water Rate @ Shut-in",
+    "pattern": null,
+    "required": false,
+    "row_number": 45,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "stb/d",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.158987294928,
+        "system": "Field",
+        "unit": "stb/d"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "Sm\u00b3/d"
+      }
+    ],
+    "unit_column": "water_rate_shut_in_unit",
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Water Rate @ The First Choke Back": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "water_rate_the_first_choke_back"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Water Rate @ The First Choke Back",
+    "pattern": null,
+    "required": false,
+    "row_number": 44,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "stb/d",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.158987294928,
+        "system": "Field",
+        "unit": "stb/d"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "Sm\u00b3/d"
+      }
+    ],
+    "unit_column": "water_rate_the_first_choke_back_unit",
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Sand Production & Well Performance::Well PI after choke-back": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "well_pi_after_choke_back"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Well PI after choke-back",
+    "pattern": null,
+    "required": false,
+    "row_number": 32,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Sand Production & Well Performance",
+    "table": "well",
+    "unit": "stb/d/psi or mmscf/d/psi",
+    "unit_basis": {
+      "by_answer": {
+        "Gas Condensate Producer": "gas",
+        "Gas Producer": "gas",
+        "Oil Producer": "liquid"
+      },
+      "parameter": "Well type"
+    },
+    "unit_choices": [
+      {
+        "group": "liquid",
+        "offset": 0,
+        "scale": 2.305915758420269,
+        "system": "Field",
+        "unit": "stb/d/psi"
+      },
+      {
+        "group": "gas",
+        "offset": 0,
+        "scale": 410701.1369357066,
+        "system": "Field",
+        "unit": "MMSCF/d/psi"
+      },
+      {
+        "group": "liquid",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "Sm\u00b3 liquid/d/bar"
+      },
+      {
+        "group": "gas",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "Sm\u00b3 gas/d/bar"
+      }
+    ],
+    "unit_column": "well_pi_after_choke_back_unit",
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Sand Control Failure",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Well & Field Identification::Field identification number (anonymized)": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "field_identification_number_anonymized"
+    ],
+    "db_type": "Text",
+    "kind": "text",
+    "mask": "AAA-F-###",
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Field identification number (anonymized)",
+    "pattern": "^[A-Z]{3}-F-[0-9]{3}$",
+    "required": false,
+    "row_number": 11,
+    "same_code_as": "Well identification number (anonymized)",
+    "scope": "well",
+    "step": null,
+    "subcategory": "Well & Field Identification",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Well & Field Identification::Is this a Multilateral Well?": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "is_this_a_multilateral_well"
+    ],
+    "db_type": "Boolean",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "parameter": "Is this a Multilateral Well?",
+    "pattern": null,
+    "required": true,
+    "row_number": 6,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Well & Field Identification",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Well & Field Identification::Number of laterals": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "number_of_laterals"
+    ],
+    "db_type": "Integer",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": 100,
+    "min_length": null,
+    "min_value": 2,
+    "options": [],
+    "parameter": "Number of laterals",
+    "pattern": null,
+    "required": true,
+    "row_number": 7,
+    "same_code_as": null,
+    "scope": "well",
+    "step": 1,
+    "subcategory": "Well & Field Identification",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [],
+      "show": [
+        {
+          "parameter": "Is this a Multilateral Well?",
+          "value": "Yes"
+        }
+      ],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Well & Field Identification::Operating environment": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "operating_environment"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Onshore",
+      "Shelf Offshore (< 3,000 ft)",
+      "Deepwater Offshore (3,000 - 6,000 ft)",
+      "Ultra-Deepwater Offshore (> 6,000 ft)",
+      "Unknown / Not Disclosed"
+    ],
+    "parameter": "Operating environment",
+    "pattern": null,
+    "required": true,
+    "row_number": 8,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Well & Field Identification",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Well & Field Identification::Operator name": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "operator_name"
+    ],
+    "db_type": "Text",
+    "kind": "text",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Operator name",
+    "pattern": null,
+    "required": true,
+    "row_number": 12,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Well & Field Identification",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Well & Field Identification::Operator type": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "operator_type"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "International Major / Supermajor",
+      "National Oil Company",
+      "Independent Operator",
+      "Small / Private Operator",
+      "Joint Venture Operator",
+      "Service Company / Integrated Project Operator",
+      "Other / Not Disclosed"
+    ],
+    "parameter": "Operator type",
+    "pattern": null,
+    "required": true,
+    "row_number": 13,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Well & Field Identification",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Well & Field Identification::Region": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "region"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "US Gulf Coast / Gulf Shelf",
+      "US Gulf / Deepwater",
+      "Central America",
+      "North Sea / Northeast Atlantic",
+      "West Africa Atlantic Margin",
+      "Brazil / South Atlantic Margin",
+      "Middle East / Arabian Gulf",
+      "Caspian / Central Asia",
+      "North Africa / Eastern Mediterranean",
+      "South & Southeast Asia",
+      "East Asia",
+      "Australasia",
+      "North America Onshore / Heavy Oil",
+      "Latin America Onshore",
+      "Latin America Offshore / Caribbean",
+      "Other / Not Disclosed"
+    ],
+    "parameter": "Region",
+    "pattern": null,
+    "required": true,
+    "row_number": 14,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Well & Field Identification",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Well & Field Identification::Tree type": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "tree_type"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Wet Tree",
+      "Dry Tree"
+    ],
+    "parameter": "Tree type",
+    "pattern": null,
+    "required": true,
+    "row_number": 10,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Well & Field Identification",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null,
+    "visibility": {
+      "hide": [
+        {
+          "parameter": "Operating environment",
+          "value": "Onshore"
+        }
+      ],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Well & Field Identification::Water depth": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "water_depth"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Water depth",
+    "pattern": null,
+    "required": true,
+    "row_number": 9,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Well & Field Identification",
+    "table": "well",
+    "unit": "ft",
+    "unit_choices": [
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 0.3048,
+        "system": "Field",
+        "unit": "ft"
+      },
+      {
+        "group": "default",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "m"
+      }
+    ],
+    "unit_column": "water_depth_unit",
+    "visibility": {
+      "hide": [
+        {
+          "parameter": "Operating environment",
+          "value": "Onshore"
+        }
+      ],
+      "show": [],
+      "subcategory_hide": [],
+      "subcategory_show": []
+    }
+  },
+  "well::Well Specific Information::Well & Field Identification::Well identification number (anonymized)": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "well_identification_number_anonymized"
+    ],
+    "db_type": "Text",
+    "kind": "text",
+    "mask": "AAA-I-#####",
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [],
+    "parameter": "Well identification number (anonymized)",
+    "pattern": "^[A-Z]{3}-I-[0-9]{5}$",
+    "required": true,
+    "row_number": 4,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Well & Field Identification",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  },
+  "well::Well Specific Information::Well & Field Identification::Well type": {
+    "category": "Well Specific Information",
+    "db_columns": [
+      "well_type"
+    ],
+    "db_type": "Text",
+    "kind": "select",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": null,
+    "options": [
+      "Oil Producer",
+      "Gas Producer",
+      "Gas Condensate Producer"
+    ],
+    "parameter": "Well type",
+    "pattern": null,
+    "required": true,
+    "row_number": 5,
+    "same_code_as": null,
+    "scope": "well",
+    "step": null,
+    "subcategory": "Well & Field Identification",
+    "table": "well",
+    "unit": "",
+    "unit_choices": [],
+    "unit_column": null
+  }
+}

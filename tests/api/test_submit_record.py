@@ -29,7 +29,7 @@ def test_submit_happy_path_creates_rows_in_all_four_tables(client, seeded_org, d
     assert well is not None
     assert well.organization_id == org.id
     assert well.well_identification_number_anonymized == "TST-I-00042"
-    assert well.schema_version == payload["schema_version"]
+    assert well.schema_version == str(payload["schema_version"])
     assert well.severity_of_sand_production is None
     assert len(well.laterals) == 1
     assert well.laterals[0].number_of_completion_intervals == 1

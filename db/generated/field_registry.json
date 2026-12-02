@@ -3583,10 +3583,10 @@
       "subcategory_show": []
     }
   },
-  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Core Derived Min Rock UCS": {
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Core Derived P10 Rock UCS": {
     "category": "Reservoir Characterization",
     "db_columns": [
-      "core_derived_min_rock_ucs"
+      "core_derived_p10_rock_ucs"
     ],
     "db_type": "Numeric",
     "kind": "number",
@@ -3596,7 +3596,7 @@
     "min_length": null,
     "min_value": 0,
     "options": [],
-    "parameter": "Core Derived Min Rock UCS",
+    "parameter": "Core Derived P10 Rock UCS",
     "pattern": null,
     "required": false,
     "row_number": 132,
@@ -3622,7 +3622,7 @@
         "unit": "bar"
       }
     ],
-    "unit_column": "core_derived_min_rock_ucs_unit"
+    "unit_column": "core_derived_p10_rock_ucs_unit"
   },
   "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Core Derived P50 Rock UCS": {
     "category": "Reservoir Characterization",
@@ -3781,47 +3781,6 @@
     "unit": "",
     "unit_choices": [],
     "unit_column": null
-  },
-  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Frac gradient": {
-    "category": "Reservoir Characterization",
-    "db_columns": [
-      "frac_gradient"
-    ],
-    "db_type": "Numeric",
-    "kind": "number",
-    "mask": null,
-    "max_length": null,
-    "max_value": null,
-    "min_length": null,
-    "min_value": 0,
-    "options": [],
-    "parameter": "Frac gradient",
-    "pattern": null,
-    "required": false,
-    "row_number": 154,
-    "same_code_as": null,
-    "scope": "sand_body",
-    "step": null,
-    "subcategory": "Reservoir Rock and Fluid Properties",
-    "table": "sand_body",
-    "unit": "ppg",
-    "unit_choices": [
-      {
-        "group": "gradient",
-        "offset": 0,
-        "scale": 0.011750958334472443,
-        "system": "Field",
-        "unit": "ppg"
-      },
-      {
-        "group": "gradient",
-        "offset": 0,
-        "scale": 1,
-        "system": "SI",
-        "unit": "bar/m"
-      }
-    ],
-    "unit_column": "frac_gradient_unit"
   },
   "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Gas Formation Volume Factor (Bg) at downhole conditions": {
     "category": "Reservoir Characterization",
@@ -4515,6 +4474,47 @@
     "unit": "",
     "unit_choices": [],
     "unit_column": null
+  },
+  "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Shmin gradient": {
+    "category": "Reservoir Characterization",
+    "db_columns": [
+      "shmin_gradient"
+    ],
+    "db_type": "Numeric",
+    "kind": "number",
+    "mask": null,
+    "max_length": null,
+    "max_value": null,
+    "min_length": null,
+    "min_value": 0,
+    "options": [],
+    "parameter": "Shmin gradient",
+    "pattern": null,
+    "required": false,
+    "row_number": 154,
+    "same_code_as": null,
+    "scope": "sand_body",
+    "step": null,
+    "subcategory": "Reservoir Rock and Fluid Properties",
+    "table": "sand_body",
+    "unit": "ppg",
+    "unit_choices": [
+      {
+        "group": "gradient",
+        "offset": 0,
+        "scale": 0.011750958334472443,
+        "system": "Field",
+        "unit": "ppg"
+      },
+      {
+        "group": "gradient",
+        "offset": 0,
+        "scale": 1,
+        "system": "SI",
+        "unit": "bar/m"
+      }
+    ],
+    "unit_column": "shmin_gradient_unit"
   },
   "sand_body::Reservoir Characterization::Reservoir Rock and Fluid Properties::Solution Gas Ratio (Rs)": {
     "category": "Reservoir Characterization",

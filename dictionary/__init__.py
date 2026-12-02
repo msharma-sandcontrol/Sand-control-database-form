@@ -26,13 +26,21 @@ from dictionary.parsing import (
     parse_validation_cell,
     safe_literal,
 )
-from dictionary.schema_version import CURRENT_SCHEMA_VERSION
+from dictionary.schema_version import (
+    CURRENT_SCHEMA_VERSION,
+    SUPPORTED_SCHEMA_VERSIONS,
+    is_supported_schema_version,
+    parse_stored_schema_version,
+)
 from dictionary.visibility import build_visibility_rules, target_rules
 
 __all__ = [
     "COMPLETION_SCOPE",
     "LATERAL_SCOPE",
     "CURRENT_SCHEMA_VERSION",
+    "SUPPORTED_SCHEMA_VERSIONS",
+    "is_supported_schema_version",
+    "parse_stored_schema_version",
     "MULTI_LABEL_SUFFIX_RE",
     "SAND_BODY_SCOPE",
     "SHEET_NAME",

@@ -5,7 +5,7 @@ db/generated/well_columns.py, never hand-edited).
 """
 from __future__ import annotations
 
-from sqlalchemy import Column, DateTime, ForeignKey, Integer, Table, func
+from sqlalchemy import Column, DateTime, ForeignKey, Integer, Table, Text, func
 from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import relationship
 
@@ -17,7 +17,9 @@ well_table = Table(
     Base.metadata,
     Column("id", Integer, primary_key=True),
     Column("organization_id", Integer, ForeignKey("organizations.id"), nullable=False, index=True),
-    Column("schema_version", Integer, nullable=False, server_default="0"),
+    # "0" or "1.0.0" (dictionary/schema_version.py). No default: every record
+    # states which version's questions it answers.
+    Column("schema_version", Text, nullable=False),
     Column("created_at", DateTime(timezone=True), nullable=False, server_default=func.now()),
     Column("updated_at", DateTime(timezone=True), nullable=False, server_default=func.now(), onupdate=func.now()),
     # The client's own `generated_at` timestamp from the export JSON, distinct

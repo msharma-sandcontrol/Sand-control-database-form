@@ -8,6 +8,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends curl \
 COPY pyproject.toml ./
 COPY dictionary ./dictionary
 COPY db ./db
+COPY schemas ./schemas
 COPY backend ./backend
 COPY MASTER.xlsx ./MASTER.xlsx
 

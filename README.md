@@ -21,10 +21,12 @@ Lateral / Completion Interval / Sand Body layout. Files are named after the
 well's anonymized ID (e.g. `XOM-I-00001_draft.json`); draft filenames end in
 _draft and validated exports end in _complete. The same status is recorded inside each file, and the
 API rejects files explicitly marked as drafts. Both file formats carry
-`schema_version: 0` while the schema is in development. The API requires that
-version and stores it with submitted records. Version 0 may evolve without a
-version bump until company submissions begin; after that point, freeze a first
-stable version and add explicit compatibility handling for later changes.
+`schema_version`, currently `"1.0.0"`, which is locked: any change to the
+questions needs a new version. Version 0, used for the first submissions, is
+frozen in `schemas/v0/` with its own form. The API accepts both, checks each
+record with its own version's rules, and stores the version with it. Answers are
+never converted between versions, so the 1.0.0 form does not open version 0
+files; open those in `schemas/v0/sand_control_form.html`.
 
 This repository is the durable source of truth for the whole system --
 schema, migrations, backend, form, tests, and configuration. It does **not**
@@ -38,6 +40,7 @@ MASTER.xlsx            the data dictionary -- shared input to both form/ and db/
 dictionary/             shared parser for MASTER.xlsx (used by form/ and db/)
 form/                   generates the standalone HTML intake form
 docs/                   generated, interactive form logic explorer
+schemas/                frozen schema versions (v0, v1.0.0) -- never edited
 db/                     SQLAlchemy schema, dictionary-driven codegen, Alembic migrations
 backend/                FastAPI app (org-token auth, submit/fetch records)
 tests/                  pytest suite (dictionary, db, migrations, api)
@@ -73,7 +76,7 @@ the last value the user entered, so switching back restores its original digits;
 editing the converted number starts a new conversion chain. The API also returns
 database decimals as strings so readback does not lose digits through a JSON
 floating-point number. Sand-body Fluid Type selects Oil Bo or Gas Bg (for
-Condensate, Wet Gas, and Dry Gas) at row 146, with explicit ratio units.
+Condensate, Wet Gas, and Dry Gas) at row 148, with explicit ratio units.
 Condensate, Wet Gas, and Dry Gas also hide the oil-only Bubble Point and Rs;
 Condensate shows Dew Point Pressure and CGR instead. The SI pressure unit is
 bar. See

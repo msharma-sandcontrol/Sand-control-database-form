@@ -1,8 +1,13 @@
 """Translates between the nested Category -> Subcategory -> Parameter -> value
 JSON shape (exactly what the form's "Export as JSON" button produces) and the
 flat {db_column: python_value} dicts the ORM models need -- in both
-directions, driven entirely by db/generated/field_registry.json so there is
-exactly one place that knows what a bucket means.
+directions, driven entirely by a field registry so there is exactly one
+place that knows what a bucket means.
+
+Each schema version has its own registry: the current one is
+db/generated/field_registry.json, older ones are the frozen copies under
+schemas/. Every public function takes the record's `version` (default: the
+current one), so a version 0 record is always read with version 0's rules.
 """
 from __future__ import annotations
 
@@ -13,10 +18,16 @@ from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from typing import Any
 
+from dictionary import CURRENT_SCHEMA_VERSION
 from dictionary.masks import mask_code
 from dictionary.structure import LEVELS
 
 REGISTRY_PATH = Path(__file__).resolve().parent / "generated" / "field_registry.json"
+SCHEMAS_DIR = Path(__file__).resolve().parent.parent / "schemas"
+REGISTRY_PATHS: dict[int | str, Path] = {
+    0: SCHEMAS_DIR / "v0" / "field_registry.json",
+    CURRENT_SCHEMA_VERSION: REGISTRY_PATH,
+}
 
 _TRUE_STRINGS = {"yes", "true"}
 
@@ -29,16 +40,23 @@ class MappingError(ValueError):
         super().__init__("; ".join(errors))
 
 
-def _load_registry() -> dict[str, dict]:
-    with REGISTRY_PATH.open(encoding="utf-8") as f:
+def _load_registry(path: Path) -> dict[str, dict]:
+    with path.open(encoding="utf-8") as f:
         return json.load(f)
 
 
-_REGISTRY = _load_registry()
-_BY_SCOPE: dict[str, dict[str, dict]] = {}
-for _key, _entry in _REGISTRY.items():
-    _scope, _rest = _key.split("::", 1)
-    _BY_SCOPE.setdefault(_scope, {})[_rest] = _entry
+def _group_by_scope(registry: dict[str, dict]) -> dict[str, dict[str, dict]]:
+    by_scope: dict[str, dict[str, dict]] = {}
+    for key, entry in registry.items():
+        scope, rest = key.split("::", 1)
+        by_scope.setdefault(scope, {})[rest] = entry
+    return by_scope
+
+
+REGISTRIES = {version: _load_registry(path) for version, path in REGISTRY_PATHS.items()}
+BY_SCOPE = {version: _group_by_scope(registry) for version, registry in REGISTRIES.items()}
+_REGISTRY = REGISTRIES[CURRENT_SCHEMA_VERSION]
+_BY_SCOPE = BY_SCOPE[CURRENT_SCHEMA_VERSION]
 
 
 def _level_limits() -> dict[str, int]:
@@ -266,18 +284,20 @@ def _applicable(index: dict[str, dict], bucket: dict) -> tuple[dict[str, bool], 
     return {key: _visible(entry, active_values) for key, entry in entries}, active_values
 
 
-def parent_answers(bucket: dict[str, dict[str, dict[str, Any]]], scope: str) -> dict[str, Any]:
+def parent_answers(bucket: dict[str, dict[str, dict[str, Any]]], scope: str,
+                   version: int | str = CURRENT_SCHEMA_VERSION) -> dict[str, Any]:
     """Visible answers in a parent bucket, keyed by Parameter name.
 
     Passed as flatten_bucket(..., inherited=) for child records whose rules
     fall back to a parent answer. Hidden answers are dropped, as in the form.
     """
-    return _applicable(_BY_SCOPE.get(scope, {}), bucket)[1]
+    return _applicable(BY_SCOPE[version].get(scope, {}), bucket)[1]
 
 
 def flatten_bucket(bucket: dict[str, dict[str, dict[str, Any]]], scope: str,
-                   inherited: dict[str, Any] | None = None) -> dict[str, Any]:
-    """Validate fields against the workbook registry and flatten DB values.
+                   inherited: dict[str, Any] | None = None,
+                   version: int | str = CURRENT_SCHEMA_VERSION) -> dict[str, Any]:
+    """Validate fields against that version's registry and flatten DB values.
 
     A required field only applies when the form would show it. Values sent
     for hidden questions are rejected so hand-built API records cannot carry
@@ -285,7 +305,7 @@ def flatten_bucket(bucket: dict[str, dict[str, dict[str, Any]]], scope: str,
     holds parent answers (see parent_answers) for rules that fall back to them.
     """
     inherited = inherited or {}
-    index = _BY_SCOPE.get(scope, {})
+    index = BY_SCOPE[version].get(scope, {})
     visible, active_values = _applicable(index, bucket)
     flat: dict[str, Any] = {}
     errors: list[str] = []
@@ -348,14 +368,15 @@ def _code_mismatches(index: dict[str, dict], visible: dict[str, bool],
     return errors
 
 
-def build_record_out(row_values: dict[str, Any], scope: str) -> dict[str, dict[str, dict[str, Any]]]:
+def build_record_out(row_values: dict[str, Any], scope: str,
+                     version: int | str = CURRENT_SCHEMA_VERSION) -> dict[str, dict[str, dict[str, Any]]]:
     """Inverse of flatten_bucket: given {db_column: value} for one ORM row,
     regroups into Category -> Subcategory -> Parameter -> value, re-merging
     multi_number sub-columns and re-serializing dates/Decimals/bools back to
     the same JSON-friendly representation the form itself emits.
     """
     out: dict[str, dict[str, dict[str, Any]]] = {}
-    for entry in _REGISTRY.values():
+    for entry in REGISTRIES[version].values():
         if entry["scope"] != scope:
             continue
         columns = entry["db_columns"]

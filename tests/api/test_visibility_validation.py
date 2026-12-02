@@ -102,7 +102,7 @@ def test_offshore_required_fields_are_exempt_onshore(make_payload):
         RecordIngest.model_validate(offshore)
 
 
-@pytest.mark.parametrize("version", [None, 1, "0", True])
+@pytest.mark.parametrize("version", [None, 1, "0", False, 0.0, "1.0", "1.0.1", True])
 def test_schema_version_is_explicit_and_exact(make_payload, version):
     payload = make_payload()
     if version is None:
@@ -111,7 +111,7 @@ def test_schema_version_is_explicit_and_exact(make_payload, version):
         payload["schema_version"] = version
     with pytest.raises(ValidationError, match="schema_version"):
         RecordIngest.model_validate(payload)
-    assert CURRENT_SCHEMA_VERSION == 0
+    assert CURRENT_SCHEMA_VERSION == "1.0.0"
 
 
 RESERVOIR = ("Reservoir Characterization", "Reservoir Rock and Fluid Properties")

@@ -95,7 +95,7 @@ def make_payload():
     answers are set. This covers Onshore, No failure, and severity under Yes
     without copying those rules into the fixture.
     """
-    from db.mapping import _BY_SCOPE, _applicable
+    from db.mapping import BY_SCOPE, _applicable
     from dictionary import CURRENT_SCHEMA_VERSION
 
     def _sample(entry: dict, active_values: dict):
@@ -119,15 +119,16 @@ def make_payload():
         return "sample text"
 
     def _factory(sand_failure: str = "No", well_type: str = "Oil Producer",
-                 environment: str = "Onshore") -> dict:
-        buckets: dict[str, dict] = {scope: {} for scope in _BY_SCOPE}
+                 environment: str = "Onshore", version: int | str = CURRENT_SCHEMA_VERSION) -> dict:
+        by_scope = BY_SCOPE[version]
+        buckets: dict[str, dict] = {scope: {} for scope in by_scope}
         controls = {
             "Sand Control Failure": sand_failure,
             "Is this a Multilateral Well?": "No",
             "Well type": well_type,
             "Operating environment": environment,
         }
-        for scope, index in _BY_SCOPE.items():
+        for scope, index in by_scope.items():
             bucket = buckets[scope]
             for entry in sorted(index.values(), key=lambda item: item["row_number"]):
                 visible, active_values = _applicable(index, bucket)
@@ -140,7 +141,7 @@ def make_payload():
                 (bucket.setdefault(entry["category"], {})
                        .setdefault(entry["subcategory"], {})[entry["parameter"]]) = value
         return {
-            "schema_version": CURRENT_SCHEMA_VERSION,
+            "schema_version": version,
             "well": buckets.get("well", {}),
             "laterals": [{
                 "fields": buckets.get("lateral", {}),

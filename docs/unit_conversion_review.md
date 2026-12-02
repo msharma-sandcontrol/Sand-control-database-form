@@ -51,7 +51,7 @@ however many times the units are switched.
 | 149 | cP | Pa·s | × 0.001 | Dynamic viscosity. |
 | 151 | scf/stb | Sm³/Sm³ | × 0.17810760668 | Gas basis: 60°F/14.73 psia; liquid basis: stock tank at 60°F. |
 | 153 | stb/MMscf | Sm³/10⁶ Sm³ | × 5.6145833333 | Condensate-to-gas ratio: one barrel is 5.6146 ft³; both volumes at standard conditions. |
-| 154 | ppg (equivalent mud weight for frac gradient) | bar/m | × 0.011750958334 | Treats the row as equivalent mud weight and uses standard gravity. |
+| 154 | ppg (equivalent mud weight for Shmin gradient) | bar/m | × 0.011750958334 | Treats the row as equivalent mud weight and uses standard gravity. |
 
 ## Selection and save rules
 

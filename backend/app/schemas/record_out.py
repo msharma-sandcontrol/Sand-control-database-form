@@ -34,7 +34,7 @@ class RecordOut(BaseModel):
     organization_id: int
     created_at: datetime
     submitted_at: datetime | None
-    schema_version: int
+    schema_version: int | str
     record_status: Literal["draft", "complete"] | None = None
     comments: dict[str, Any] | None = None
     well: Bucket

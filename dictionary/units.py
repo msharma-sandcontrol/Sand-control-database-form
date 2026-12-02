@@ -87,7 +87,7 @@ def choices_for(row: ParamRow) -> list[dict]:
             _choice("screen gauge", "Field", "opening", 25.4),
             _choice("micron", "both", "opening", 1),
         ]
-    if label == "ppg" and row.parameter == "Frac gradient":
+    if label == "ppg" and row.parameter == "Shmin gradient":
         return [
             _choice("ppg", "Field", "gradient", LB / GALLON * 9.80665 / BAR),
             _choice("bar/m", "SI", "gradient", 1),
